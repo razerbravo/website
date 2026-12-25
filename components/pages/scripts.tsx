@@ -1517,14 +1517,7 @@ export default function ScriptsPage() {
                   "grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4 mt-[50px]"
                 }
               >
-                <div
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <div>
                   <div
                     className={"flex w-full justify-center gap-4 items-center"}
                   >
@@ -1567,14 +1560,7 @@ export default function ScriptsPage() {
                     </div>
                   </div>
                 </div>
-                <div
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <div>
                   <div
                     className={"flex w-full justify-center gap-4 items-center"}
                   >
@@ -1615,14 +1601,7 @@ export default function ScriptsPage() {
                     </div>
                   </div>
                 </div>
-                <div
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <div>
                   <div
                     className={"flex w-full justify-center gap-4 items-center"}
                   >
@@ -1664,14 +1643,7 @@ export default function ScriptsPage() {
                     </div>
                   </div>
                 </div>
-                <div
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <div>
                   <div
                     className={"flex w-full justify-center gap-4 items-center"}
                   >
