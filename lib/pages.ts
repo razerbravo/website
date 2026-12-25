@@ -28,12 +28,14 @@ export type PageDefinition = {
   slug: string;
   title: string;
   description: string;
+  image: string;
   component: ComponentType;
 };
 
 export const pages: PageDefinition[] = [
   {
     slug: "/",
+    image: "/assets/media/og-image.png",
     title: "JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -41,6 +43,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/about",
+    image: "/assets/media/og-image.png",
     title: "About JG Scripts | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts builds premium vehicle gameplay systems and server tools for FiveM roleplay servers. Used by over 8,000 servers worldwide.",
@@ -48,6 +51,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/brand",
+    image: "/assets/media/og-image.png",
     title: "Brand Guide | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts logo assets, brand colours, typography, and usage guidelines.",
@@ -55,6 +59,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/cookies",
+    image: "/assets/media/og-image.png",
     title: "Cookie Policy | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -62,6 +67,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/gift-cards",
+    image: "/assets/media/og-image.png",
     title: "Gift Cards | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -69,6 +75,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/gift-cards/gift-card-10",
+    image: "/assets/media/gift-card-10-banner.png",
     title: "£10 Gift Card | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "A £10 gift card to use on the JG Scripts store. An awesome gift for a friend or family member that is looking to enhance their FiveM server.",
@@ -76,6 +83,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/gift-cards/gift-card-100",
+    image: "/assets/media/gift-card-100-banner.png",
     title: "£100 Gift Card | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "A £100 gift card to use on the JG Scripts store. An awesome gift for a friend or family member that is looking to enhance their FiveM server.",
@@ -83,6 +91,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/gift-cards/gift-card-25",
+    image: "/assets/media/gift-card-25-banner.png",
     title: "£25 Gift Card | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "A £25 gift card to use on the JG Scripts store. An awesome gift for a friend or family member that is looking to enhance their FiveM server.",
@@ -90,6 +99,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/gift-cards/gift-card-50",
+    image: "/assets/media/gift-card-50-banner.png",
     title: "£50 Gift Card | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "A £50 gift card to use on the JG Scripts store. An awesome gift for a friend or family member that is looking to enhance their FiveM server.",
@@ -97,6 +107,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/privacy",
+    image: "/assets/media/og-image.png",
     title: "Privacy Policy | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -104,6 +115,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/refunds",
+    image: "/assets/media/og-image.png",
     title: "Refunds | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -111,6 +123,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts",
+    image: "/assets/media/og-image.png",
     title: "Scripts | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -118,6 +131,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/advanced-garages",
+    image: "/assets/media/advanced-garages-banner.png",
     title:
       "Advanced Garages v4 | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
@@ -126,6 +140,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/dealerships",
+    image: "/assets/media/dealerships-banner.png",
     title: "Dealerships v2 | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "A fully featured dealership system with an in-game creator, ownable businesses, financing, test drives, in-game management, and a sleek UI—easy to run, easy to scale.",
@@ -133,6 +148,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/handling",
+    image: "/assets/media/handling-banner.png",
     title: "Handling Pro | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "Edit vehicle handling in real time with intuitive tools, presets, telemetry, and full JG Mechanic integration—no framework required.",
@@ -140,6 +156,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/hud",
+    image: "/assets/media/hud-banner.png",
     title: "HUD | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "FiveM's most flexible HUD: 25+ styles, component drag & resize (even the minimap), ultrawide-ready & vehicle controls. Use with any framework or standalone.",
@@ -147,6 +164,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/mechanic",
+    image: "/assets/media/mechanic-banner.png",
     title: "Mechanic | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "FiveM's most popular mechanic script—tuning, stance, resprays, dyno, manual transmissions, upgrades, servicing and more in one customizable system.",
@@ -154,6 +172,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/used-vehicles",
+    image: "/assets/media/used-vehicles-banner.png",
     title: "Used Vehicles | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "Sell real player-owned vehicles through an online marketplace, live auctions, self-service lots and owned dealerships. One click integration with JG Dealerships.",
@@ -161,6 +180,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/vehicle-keys",
+    image: "/assets/media/vehicle-keys.webp",
     title: "Vehicle Keys | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "Branded key fobs, hands-on vehicle theft and security upgrades for your FiveM server.",
@@ -168,12 +188,14 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/scripts/vehicle-mileage",
+    image: "/assets/media/vehicle-mileage-banner.png",
     title: "Vehicle Mileage v2 | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description: "Track your vehicle's mileage in real-time.",
     component: ScriptsVehicleMileagePage,
   },
   {
     slug: "/scripts/vehicle-studio",
+    image: "/assets/media/vehicle-studio-banner.png",
     title: "Vehicle Studio | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "FiveM vehicle photography tool for creating bulk high-resolution vehicle images with transparent backgrounds for garages, dealerships, stores and custom scripts.",
@@ -181,6 +203,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/subscription",
+    image: "/assets/media/subscription-banner.png",
     title: "JG+ Subscription | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -188,6 +211,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/support",
+    image: "/assets/media/og-image.png",
     title: "Support | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
@@ -195,6 +219,7 @@ export const pages: PageDefinition[] = [
   },
   {
     slug: "/terms",
+    image: "/assets/media/og-image.png",
     title: "Terms | JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
     description:
       "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getPageMetadata } from "@/lib/metadata";
 import { getPage, pages } from "@/lib/pages";
 
 type RouteContext = {
@@ -23,7 +24,7 @@ export async function generateMetadata({
 }: RouteContext): Promise<Metadata> {
   const page = findPage((await params).slug);
   if (!page) return {};
-  return { title: page.title, description: page.description };
+  return getPageMetadata(page);
 }
 
 export default async function Page({ params }: RouteContext) {

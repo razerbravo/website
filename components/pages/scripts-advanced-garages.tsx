@@ -272,7 +272,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                      src={"/assets/media/advanced-garages-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -300,7 +300,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                          src={"/assets/media/advanced-garages-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -324,32 +324,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-1.1a18_ofjvki-f.png"
-                          }
-                          unoptimized
-                        />
-                      </picture>
-                    </span>
-                    <span className={"ZM7bOG_thumbnail"}>
-                      <picture>
-                        <source
-                          media={"(min-width: 768px)"}
-                          srcSet={
-                            "R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-                          }
-                        />
-                        <Image
-                          alt={""}
-                          fetchPriority={"auto"}
-                          loading={"lazy"}
-                          width={1920}
-                          height={1080}
-                          decoding={"async"}
-                          className={"ZM7bOG_thumbnailImage"}
-                          style={{ color: "transparent" } as CSSProperties}
-                          sizes={"84px"}
-                          src={
-                            "/assets/media/ag-screenshot-2.1r6ezl9fru0oq.png"
+                            "/assets/media/advanced-garages-screenshot-01.png"
                           }
                           unoptimized
                         />
@@ -374,7 +349,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-3.1zk54w5u6_--v.png"
+                            "/assets/media/advanced-garages-screenshot-02.png"
                           }
                           unoptimized
                         />
@@ -399,7 +374,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-4.2jw9gccs28i_8.png"
+                            "/assets/media/advanced-garages-screenshot-03.png"
                           }
                           unoptimized
                         />
@@ -424,7 +399,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-5.00592tiq-a9e9.png"
+                            "/assets/media/advanced-garages-screenshot-04.png"
                           }
                           unoptimized
                         />
@@ -449,7 +424,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-6.143su7jcjwejy.png"
+                            "/assets/media/advanced-garages-screenshot-05.png"
                           }
                           unoptimized
                         />
@@ -474,7 +449,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-7.3y2hu1gw5klgo.png"
+                            "/assets/media/advanced-garages-screenshot-06.png"
                           }
                           unoptimized
                         />
@@ -499,7 +474,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-8.37khscafz7sjh.png"
+                            "/assets/media/advanced-garages-screenshot-07.png"
                           }
                           unoptimized
                         />
@@ -524,7 +499,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-9.2hysuzkcppmz5.png"
+                            "/assets/media/advanced-garages-screenshot-08.png"
                           }
                           unoptimized
                         />
@@ -549,7 +524,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-10.176i9xfq8jkhc.png"
+                            "/assets/media/advanced-garages-screenshot-09.png"
                           }
                           unoptimized
                         />
@@ -574,7 +549,7 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-11.3zi63r8v5vev_.png"
+                            "/assets/media/advanced-garages-screenshot-10.png"
                           }
                           unoptimized
                         />
@@ -599,7 +574,32 @@ export default function ScriptsAdvancedGaragesPage() {
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
                           src={
-                            "/assets/media/ag-screenshot-12.0exthkmi9jcjg.png"
+                            "/assets/media/advanced-garages-screenshot-11.png"
+                          }
+                          unoptimized
+                        />
+                      </picture>
+                    </span>
+                    <span className={"ZM7bOG_thumbnail"}>
+                      <picture>
+                        <source
+                          media={"(min-width: 768px)"}
+                          srcSet={
+                            "R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                          }
+                        />
+                        <Image
+                          alt={""}
+                          fetchPriority={"auto"}
+                          loading={"lazy"}
+                          width={1920}
+                          height={1080}
+                          decoding={"async"}
+                          className={"ZM7bOG_thumbnailImage"}
+                          style={{ color: "transparent" } as CSSProperties}
+                          sizes={"84px"}
+                          src={
+                            "/assets/media/advanced-garages-screenshot-12.png"
                           }
                           unoptimized
                         />
@@ -634,7 +634,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       height={2328}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-list.3m8yg93lmlo27.webp"}
+                      src={"/assets/media/hero-list.webp"}
                       unoptimized
                     />
                   </picture>
@@ -657,7 +657,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       height={2286}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-map.237rj3w64i1ui.webp"}
+                      src={"/assets/media/advanced-garages-map.webp"}
                       unoptimized
                     />
                   </picture>
@@ -680,7 +680,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       height={2004}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-grid.0-sx4vuve6-pv.webp"}
+                      src={"/assets/media/hero-grid.webp"}
                       unoptimized
                     />
                   </picture>
@@ -1483,7 +1483,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-1.1a18_ofjvki-f.png"}
+                    src={"/assets/media/advanced-garages-screenshot-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1532,7 +1532,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-2.1r6ezl9fru0oq.png"}
+                    src={"/assets/media/advanced-garages-screenshot-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1581,7 +1581,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-3.1zk54w5u6_--v.png"}
+                    src={"/assets/media/advanced-garages-screenshot-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1630,7 +1630,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-4.2jw9gccs28i_8.png"}
+                    src={"/assets/media/advanced-garages-screenshot-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1679,7 +1679,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-5.00592tiq-a9e9.png"}
+                    src={"/assets/media/advanced-garages-screenshot-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1728,7 +1728,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-6.143su7jcjwejy.png"}
+                    src={"/assets/media/advanced-garages-screenshot-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -1777,7 +1777,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-7.3y2hu1gw5klgo.png"}
+                    src={"/assets/media/advanced-garages-screenshot-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -1826,7 +1826,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-8.37khscafz7sjh.png"}
+                    src={"/assets/media/advanced-garages-screenshot-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -1875,7 +1875,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-9.2hysuzkcppmz5.png"}
+                    src={"/assets/media/advanced-garages-screenshot-09.png"}
                     unoptimized
                   />
                 </picture>
@@ -1924,7 +1924,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-10.176i9xfq8jkhc.png"}
+                    src={"/assets/media/advanced-garages-screenshot-10.png"}
                     unoptimized
                   />
                 </picture>
@@ -1973,7 +1973,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-11.3zi63r8v5vev_.png"}
+                    src={"/assets/media/advanced-garages-screenshot-11.png"}
                     unoptimized
                   />
                 </picture>
@@ -2022,7 +2022,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ag-screenshot-12.0exthkmi9jcjg.png"}
+                    src={"/assets/media/advanced-garages-screenshot-12.png"}
                     unoptimized
                   />
                 </picture>
@@ -2093,9 +2093,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 276px, 331px"}
-                        src={
-                          "/assets/media/vehicle-browsing-background.2rz_hz8qft_oi.png"
-                        }
+                        src={"/assets/media/vehicle-browsing-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2120,9 +2118,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 177px, 212px"}
-                        src={
-                          "/assets/media/vehicle-browsing-foreground.3tc4xwinwtl0e.png"
-                        }
+                        src={"/assets/media/vehicle-browsing-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2177,9 +2173,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 289px, 346px"}
-                        src={
-                          "/assets/media/admin-tools-background.33xvj7w_tv2a7.png"
-                        }
+                        src={"/assets/media/admin-tools-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2204,9 +2198,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 240px, 288px"}
-                        src={
-                          "/assets/media/admin-tools-foreground.1m6qovo9k7a3-.png"
-                        }
+                        src={"/assets/media/admin-tools-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2261,9 +2253,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 289px, 347px"}
-                        src={
-                          "/assets/media/vehicle-types-background.270h5fpwxi7z8.png"
-                        }
+                        src={"/assets/media/vehicle-types-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2288,9 +2278,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 180px, 216px"}
-                        src={
-                          "/assets/media/vehicle-types-foreground.3lh12337ii1gx.png"
-                        }
+                        src={"/assets/media/vehicle-types-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2345,9 +2333,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 275px, 330px"}
-                        src={
-                          "/assets/media/trailers-background.2v3ms-kqzuttv.png"
-                        }
+                        src={"/assets/media/trailers-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2372,9 +2358,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 228px, 274px"}
-                        src={
-                          "/assets/media/trailers-foreground.3sok-y9kz908x.png"
-                        }
+                        src={"/assets/media/trailers-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2430,7 +2414,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 283px, 340px"}
                         src={
-                          "/assets/media/multiplayer-interiors-background.37f2--w-j2fzv.png"
+                          "/assets/media/multiplayer-interiors-background.png"
                         }
                         unoptimized
                       />
@@ -2457,7 +2441,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 289px, 347px"}
                         src={
-                          "/assets/media/multiplayer-interiors-foreground.1zplbn6im7nkt.png"
+                          "/assets/media/multiplayer-interiors-foreground.png"
                         }
                         unoptimized
                       />
@@ -2513,9 +2497,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 269px, 323px"}
-                        src={
-                          "/assets/media/vehicle-impound-background.2e73resn6eyqj.png"
-                        }
+                        src={"/assets/media/vehicle-impound-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2540,9 +2522,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 192px, 231px"}
-                        src={
-                          "/assets/media/vehicle-impound-foreground.2ladq7dfkfklc.png"
-                        }
+                        src={"/assets/media/vehicle-impound-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2597,9 +2577,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 233px, 280px"}
-                        src={
-                          "/assets/media/job-gang-garages-background.2pxkbyx87ecnk.png"
-                        }
+                        src={"/assets/media/job-gang-garages-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2624,9 +2602,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/job-gang-garages-foreground.1s1f4hwn17ji6.png"
-                        }
+                        src={"/assets/media/job-gang-garages-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2681,9 +2657,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 250px, 300px"}
-                        src={
-                          "/assets/media/private-garages-background.1b_7i_4i177bw.png"
-                        }
+                        src={"/assets/media/private-garages-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2708,9 +2682,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 73px, 87px"}
-                        src={
-                          "/assets/media/private-garages-foreground.1jc33ajxn37je.png"
-                        }
+                        src={"/assets/media/private-garages-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2765,9 +2737,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 273px, 328px"}
-                        src={
-                          "/assets/media/purchasable-garages-background.1bgzxixiuafwf.png"
-                        }
+                        src={"/assets/media/purchasable-garages-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2792,9 +2762,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 93px, 112px"}
-                        src={
-                          "/assets/media/purchasable-garages-foreground.0r4r7yok3-bc-.png"
-                        }
+                        src={"/assets/media/purchasable-garages-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2847,9 +2815,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 186px, 223px"}
-                        src={
-                          "/assets/media/shared-garages-background.2piegjd1ne4c9.png"
-                        }
+                        src={"/assets/media/shared-garages-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2874,9 +2840,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 142px, 170px"}
-                        src={
-                          "/assets/media/shared-garages-foreground.0zkop2tlrrb1m.png"
-                        }
+                        src={"/assets/media/shared-garages-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2931,9 +2895,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/garage-capacity-background.0bqutoygp8th3.png"
-                        }
+                        src={"/assets/media/garage-capacity-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2958,9 +2920,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/garage-capacity-foreground.2ucoaaehqh9_p.png"
-                        }
+                        src={"/assets/media/garage-capacity-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3015,9 +2975,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/vehicle-manager-background.3tmmmkesnu4g7.png"
-                        }
+                        src={"/assets/media/vehicle-manager-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3042,9 +3000,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 175px, 210px"}
-                        src={
-                          "/assets/media/vehicle-manager-foreground.3-7ofmsrp4xg8.png"
-                        }
+                        src={"/assets/media/vehicle-manager-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3099,9 +3055,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 229px, 275px"}
-                        src={
-                          "/assets/media/ongoing-development-background.34la3_3p3m30w.png"
-                        }
+                        src={"/assets/media/ongoing-development-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3126,9 +3080,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 138px, 166px"}
-                        src={
-                          "/assets/media/ongoing-development-foreground.2wrlf-3emavcn.png"
-                        }
+                        src={"/assets/media/ongoing-development-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3170,7 +3122,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/performance.1drjhevbyf4a1.png"}
+                    src={"/assets/media/advanced-garages-resource-monitor.png"}
                     unoptimized
                   />
                 </div>
@@ -3223,9 +3175,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 237px, 284px"}
-                        src={
-                          "/assets/media/support-background.2da8udtxpmdbc.png"
-                        }
+                        src={"/assets/media/support-background-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -3250,9 +3200,7 @@ export default function ScriptsAdvancedGaragesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 205px, 246px"}
-                        src={
-                          "/assets/media/support-foreground.297j5whtpiksu.png"
-                        }
+                        src={"/assets/media/support-foreground-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -3391,7 +3339,7 @@ export default function ScriptsAdvancedGaragesPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                  src={"/assets/media/advanced-garages-banner.png"}
                   fill
                   unoptimized
                 />
@@ -3405,7 +3353,7 @@ export default function ScriptsAdvancedGaragesPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                  src={"/assets/media/advanced-garages-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3525,7 +3473,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3677,7 +3625,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3834,9 +3782,7 @@ export default function ScriptsAdvancedGaragesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -4014,7 +3960,7 @@ export default function ScriptsAdvancedGaragesPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

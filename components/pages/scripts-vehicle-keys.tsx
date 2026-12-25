@@ -271,7 +271,7 @@ export default function ScriptsVehicleKeysPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                      src={"/assets/media/vehicle-keys.webp"}
                       unoptimized
                     />
                   </picture>
@@ -299,7 +299,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                          src={"/assets/media/vehicle-keys.webp"}
                           unoptimized
                         />
                       </picture>
@@ -322,9 +322,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/keyring-vehicle-details.1a4m9fgxfn920.webp"
-                          }
+                          src={"/assets/media/keyring-vehicle-details.webp"}
                           unoptimized
                         />
                       </picture>
@@ -347,9 +345,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/remote-key-fob.29za8r53lylio.webp"
-                          }
+                          src={"/assets/media/remote-key-fob.webp"}
                           unoptimized
                         />
                       </picture>
@@ -372,9 +368,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/key-inspection.0hk0yjlg7rt46.webp"
-                          }
+                          src={"/assets/media/key-inspection.webp"}
                           unoptimized
                         />
                       </picture>
@@ -397,9 +391,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/throwing-keys-from-vehicle.0hprxvofp741p.webp"
-                          }
+                          src={"/assets/media/throwing-keys-from-vehicle.webp"}
                           unoptimized
                         />
                       </picture>
@@ -422,7 +414,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/lockpicking.33ke3leoxq72u.webp"}
+                          src={"/assets/media/lockpicking.webp"}
                           unoptimized
                         />
                       </picture>
@@ -445,9 +437,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/hotwiring-wires.17gpzl_f6qnf5.webp"
-                          }
+                          src={"/assets/media/hot-wiring-wires.webp"}
                           unoptimized
                         />
                       </picture>
@@ -470,9 +460,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/ignition-reader.07y9soiosgack.webp"
-                          }
+                          src={"/assets/media/ignition-reader.webp"}
                           unoptimized
                         />
                       </picture>
@@ -495,9 +483,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/ghost-immobiliser.2kuci02r2s8ph.webp"
-                          }
+                          src={"/assets/media/ghost-immobiliser.webp"}
                           unoptimized
                         />
                       </picture>
@@ -520,9 +506,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/vehicle-gps-tracking.1_xuoqs0_58m6.webp"
-                          }
+                          src={"/assets/media/vehicle-gps-tracking.webp"}
                           unoptimized
                         />
                       </picture>
@@ -545,9 +529,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/locksmith-services.06g9vh3s-683m.webp"
-                          }
+                          src={"/assets/media/locksmith-services.webp"}
                           unoptimized
                         />
                       </picture>
@@ -570,9 +552,7 @@ export default function ScriptsVehicleKeysPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/in-game-settings.2mrqi4x9grre5.webp"
-                          }
+                          src={"/assets/media/in-game-settings.webp"}
                           unoptimized
                         />
                       </picture>
@@ -600,9 +580,9 @@ export default function ScriptsVehicleKeysPage() {
                 style={
                   {
                     "--keyring-mask":
-                      'url("/assets/media/keyring.1st_f1bd03_tt.webp")',
+                      'url("/assets/media/keyring-vehicle.webp")',
                     "--keyring-tall-mask":
-                      'url("/assets/media/keyring-tall.273hga342qrkp.webp")',
+                      'url("/assets/media/keyring-tall.webp")',
                   } as CSSProperties
                 }
               >
@@ -615,7 +595,7 @@ export default function ScriptsVehicleKeysPage() {
                   />
                   <source
                     media={"(min-width: 1200px)"}
-                    srcSet={"/assets/media/keyring-tall.273hga342qrkp.webp"}
+                    srcSet={"/assets/media/keyring-tall.webp"}
                     width={"2445"}
                     height={"3000"}
                   />
@@ -627,7 +607,7 @@ export default function ScriptsVehicleKeysPage() {
                     height={2175}
                     decoding={"async"}
                     style={{ color: "transparent" } as CSSProperties}
-                    src={"/assets/media/keyring.1st_f1bd03_tt.webp"}
+                    src={"/assets/media/keyring-vehicle.webp"}
                     unoptimized
                   />
                 </picture>
@@ -647,7 +627,7 @@ export default function ScriptsVehicleKeysPage() {
                     height={1852}
                     decoding={"async"}
                     style={{ color: "transparent" } as CSSProperties}
-                    src={"/assets/media/hand.0klvv00hkt4vy.webp"}
+                    src={"/assets/media/vehicle-key-hand.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1342,9 +1322,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/keyring-vehicle-details.1a4m9fgxfn920.webp"
-                    }
+                    src={"/assets/media/keyring-vehicle-details.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1393,7 +1371,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/remote-key-fob.29za8r53lylio.webp"}
+                    src={"/assets/media/remote-key-fob.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1442,7 +1420,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/key-inspection.0hk0yjlg7rt46.webp"}
+                    src={"/assets/media/key-inspection.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1491,9 +1469,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/throwing-keys-from-vehicle.0hprxvofp741p.webp"
-                    }
+                    src={"/assets/media/throwing-keys-from-vehicle.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1542,7 +1518,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/lockpicking.33ke3leoxq72u.webp"}
+                    src={"/assets/media/lockpicking.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1591,7 +1567,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hotwiring-wires.17gpzl_f6qnf5.webp"}
+                    src={"/assets/media/hot-wiring-wires.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1640,7 +1616,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ignition-reader.07y9soiosgack.webp"}
+                    src={"/assets/media/ignition-reader.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1689,7 +1665,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/ghost-immobiliser.2kuci02r2s8ph.webp"}
+                    src={"/assets/media/ghost-immobiliser.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1738,9 +1714,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/vehicle-gps-tracking.1_xuoqs0_58m6.webp"
-                    }
+                    src={"/assets/media/vehicle-gps-tracking.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1789,7 +1763,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/locksmith-services.06g9vh3s-683m.webp"}
+                    src={"/assets/media/locksmith-services.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1838,7 +1812,7 @@ export default function ScriptsVehicleKeysPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/in-game-settings.2mrqi4x9grre5.webp"}
+                    src={"/assets/media/in-game-settings.webp"}
                     unoptimized
                   />
                 </picture>
@@ -1896,7 +1870,7 @@ export default function ScriptsVehicleKeysPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/keyring.12h7jvey6pbuh.png"}
+                    src={"/assets/media/keyring-interface.png"}
                     unoptimized
                   />
                 </div>
@@ -1936,7 +1910,7 @@ export default function ScriptsVehicleKeysPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/player-throw.2nlk_dmy3t5og.png"}
+                    src={"/assets/media/player-throw.png"}
                     unoptimized
                   />
                 </div>
@@ -1976,7 +1950,7 @@ export default function ScriptsVehicleKeysPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/car-throw.403brsy585vu6.png"}
+                    src={"/assets/media/vehicle-key-throw.png"}
                     unoptimized
                   />
                 </div>
@@ -2029,9 +2003,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 298px, 358px"}
-                        src={
-                          "/assets/media/inspection-background.36880wr5opkk6.webp"
-                        }
+                        src={"/assets/media/inspection-background.webp"}
                         unoptimized
                       />
                     </div>
@@ -2056,9 +2028,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 124px, 149px"}
-                        src={
-                          "/assets/media/inspection-foreground.25c-essnbuu_c.webp"
-                        }
+                        src={"/assets/media/inspection-foreground.webp"}
                         unoptimized
                       />
                     </div>
@@ -2100,7 +2070,7 @@ export default function ScriptsVehicleKeysPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/npc-robbery.22eelbv6f9xmk.png"}
+                    src={"/assets/media/npc-robbery.png"}
                     unoptimized
                   />
                 </div>
@@ -2158,9 +2128,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 193px, 232px"}
-                        src={
-                          "/assets/media/lockpicking-background.2_3jmsyncn1lt.png"
-                        }
+                        src={"/assets/media/lockpicking-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2185,9 +2153,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/lockpicking-foreground.2cbxk_e_owkp1.png"
-                        }
+                        src={"/assets/media/lockpicking-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2247,9 +2213,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 226px, 271px"}
-                        src={
-                          "/assets/media/hotwiring-background.1n3m1diu--kx3.png"
-                        }
+                        src={"/assets/media/hot-wiring-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2274,9 +2238,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 91px, 109px"}
-                        src={
-                          "/assets/media/hotwiring-foreground.36eye-aw1pqkx.png"
-                        }
+                        src={"/assets/media/hot-wiring-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2336,9 +2298,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 267px, 320px"}
-                        src={
-                          "/assets/media/security-background.1j8-9su35t8iz.png"
-                        }
+                        src={"/assets/media/security-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2363,9 +2323,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 228px, 273px"}
-                        src={
-                          "/assets/media/security-foreground.0_w1wymzxoe1o.png"
-                        }
+                        src={"/assets/media/security-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2425,9 +2383,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/immobilisers-background.008m2qytgd_ic.png"
-                        }
+                        src={"/assets/media/immobilisers-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2452,9 +2408,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 241px, 290px"}
-                        src={
-                          "/assets/media/immobilisers-foreground.1lc2l7ppelq2_.png"
-                        }
+                        src={"/assets/media/immobilisers-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2514,9 +2468,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 220px, 264px"}
-                        src={
-                          "/assets/media/locksmith-background.1_bncvic-bwvs.png"
-                        }
+                        src={"/assets/media/locksmith-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2541,9 +2493,7 @@ export default function ScriptsVehicleKeysPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 119px, 143px"}
-                        src={
-                          "/assets/media/locksmith-foreground.3seevk_zcmmb3.png"
-                        }
+                        src={"/assets/media/locksmith-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2644,7 +2594,7 @@ export default function ScriptsVehicleKeysPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                  src={"/assets/media/vehicle-keys.webp"}
                   fill
                   unoptimized
                 />
@@ -2658,7 +2608,7 @@ export default function ScriptsVehicleKeysPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                  src={"/assets/media/vehicle-keys.webp"}
                   unoptimized
                 />
               </div>
@@ -2778,7 +2728,7 @@ export default function ScriptsVehicleKeysPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -2930,7 +2880,7 @@ export default function ScriptsVehicleKeysPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3080,9 +3030,7 @@ export default function ScriptsVehicleKeysPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3253,7 +3201,7 @@ export default function ScriptsVehicleKeysPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

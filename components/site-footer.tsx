@@ -23,7 +23,7 @@ export default function SiteFooter() {
               className={"grayscale brightness-200 opacity-40 mb-2"}
               style={{ color: "transparent" } as CSSProperties}
               sizes={"120px"}
-              src={"/assets/media/jg-scripts-logo.1yww3r2ix0l0d.png"}
+              src={"/assets/media/jg-scripts-logo.png"}
               unoptimized
             />
             <div
@@ -41,7 +41,7 @@ export default function SiteFooter() {
                 className={"mt-[-4px] h-auto opacity-40"}
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"53px"}
-                src={"/assets/media/tebex-logo.2zke1oat120ph.png"}
+                src={"/assets/media/tebex-logo.png"}
                 unoptimized
               />
             </div>

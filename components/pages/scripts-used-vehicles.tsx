@@ -269,9 +269,7 @@ export default function ScriptsUsedVehiclesPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -299,9 +297,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                          }
+                          src={"/assets/media/used-vehicles-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -324,9 +320,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-1.0_8m3ifo6n9-j.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-01.png"}
                           unoptimized
                         />
                       </picture>
@@ -349,9 +343,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-2.2sx_kprrcztx1.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-02.png"}
                           unoptimized
                         />
                       </picture>
@@ -374,9 +366,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-3.0n9hyyxrh7hrn.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-03.png"}
                           unoptimized
                         />
                       </picture>
@@ -399,9 +389,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-4.1xgr84e63_6e8.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-04.png"}
                           unoptimized
                         />
                       </picture>
@@ -424,9 +412,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-5.2-u4bm91mg6wf.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-05.png"}
                           unoptimized
                         />
                       </picture>
@@ -449,9 +435,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-6.1112isfsa3l88.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-06.png"}
                           unoptimized
                         />
                       </picture>
@@ -474,9 +458,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-7.1qdlx-e7f8oqz.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-07.png"}
                           unoptimized
                         />
                       </picture>
@@ -499,9 +481,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-8.11axp0xrmopw8.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-08.png"}
                           unoptimized
                         />
                       </picture>
@@ -524,9 +504,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-9.1tx3552m9vt6x.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-09.png"}
                           unoptimized
                         />
                       </picture>
@@ -549,9 +527,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-10.43vs_kil-bh-d.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-10.png"}
                           unoptimized
                         />
                       </picture>
@@ -574,9 +550,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-11.3galm6ct8xc-k.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-11.png"}
                           unoptimized
                         />
                       </picture>
@@ -599,9 +573,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-12.1zh8tzedp-dfx.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-12.png"}
                           unoptimized
                         />
                       </picture>
@@ -624,9 +596,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-13.0fwjzua8-lat9.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-13.png"}
                           unoptimized
                         />
                       </picture>
@@ -649,9 +619,7 @@ export default function ScriptsUsedVehiclesPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/uv-screenshot-14.35xo91gasexkf.png"
-                          }
+                          src={"/assets/media/used-vehicles-screenshot-14.png"}
                           unoptimized
                         />
                       </picture>
@@ -689,7 +657,7 @@ export default function ScriptsUsedVehiclesPage() {
                       height={2316}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-auction.37mpa9as1cvgo.webp"}
+                      src={"/assets/media/hero-auction.webp"}
                       unoptimized
                     />
                   </picture>
@@ -712,7 +680,7 @@ export default function ScriptsUsedVehiclesPage() {
                       height={2708}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-phone.3a068x32ngqyc.webp"}
+                      src={"/assets/media/hero-phone.webp"}
                       unoptimized
                     />
                   </picture>
@@ -1483,7 +1451,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-1.0_8m3ifo6n9-j.png"}
+                    src={"/assets/media/used-vehicles-screenshot-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1532,7 +1500,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-2.2sx_kprrcztx1.png"}
+                    src={"/assets/media/used-vehicles-screenshot-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1581,7 +1549,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-3.0n9hyyxrh7hrn.png"}
+                    src={"/assets/media/used-vehicles-screenshot-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1630,7 +1598,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-4.1xgr84e63_6e8.png"}
+                    src={"/assets/media/used-vehicles-screenshot-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1679,7 +1647,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-5.2-u4bm91mg6wf.png"}
+                    src={"/assets/media/used-vehicles-screenshot-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1728,7 +1696,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-6.1112isfsa3l88.png"}
+                    src={"/assets/media/used-vehicles-screenshot-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -1777,7 +1745,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-7.1qdlx-e7f8oqz.png"}
+                    src={"/assets/media/used-vehicles-screenshot-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -1826,7 +1794,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-8.11axp0xrmopw8.png"}
+                    src={"/assets/media/used-vehicles-screenshot-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -1875,7 +1843,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-9.1tx3552m9vt6x.png"}
+                    src={"/assets/media/used-vehicles-screenshot-09.png"}
                     unoptimized
                   />
                 </picture>
@@ -1924,7 +1892,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-10.43vs_kil-bh-d.png"}
+                    src={"/assets/media/used-vehicles-screenshot-10.png"}
                     unoptimized
                   />
                 </picture>
@@ -1973,7 +1941,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-11.3galm6ct8xc-k.png"}
+                    src={"/assets/media/used-vehicles-screenshot-11.png"}
                     unoptimized
                   />
                 </picture>
@@ -2022,7 +1990,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-12.1zh8tzedp-dfx.png"}
+                    src={"/assets/media/used-vehicles-screenshot-12.png"}
                     unoptimized
                   />
                 </picture>
@@ -2071,7 +2039,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-13.0fwjzua8-lat9.png"}
+                    src={"/assets/media/used-vehicles-screenshot-13.png"}
                     unoptimized
                   />
                 </picture>
@@ -2120,7 +2088,7 @@ export default function ScriptsUsedVehiclesPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/uv-screenshot-14.35xo91gasexkf.png"}
+                    src={"/assets/media/used-vehicles-screenshot-14.png"}
                     unoptimized
                   />
                 </picture>
@@ -2191,9 +2159,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 263px, 316px"}
-                        src={
-                          "/assets/media/real-vehicles-background.1m57s2sfzd6-2.png"
-                        }
+                        src={"/assets/media/real-vehicles-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2218,9 +2184,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 204px, 244px"}
-                        src={
-                          "/assets/media/real-vehicles-foreground.2ufr9bvxuvnoz.png"
-                        }
+                        src={"/assets/media/real-vehicles-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2275,9 +2239,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 246px, 295px"}
-                        src={
-                          "/assets/media/auctions-background.40_y4why060zq.png"
-                        }
+                        src={"/assets/media/auctions-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2302,9 +2264,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 194px, 233px"}
-                        src={
-                          "/assets/media/auctions-foreground.1hh56zjz97maa.png"
-                        }
+                        src={"/assets/media/auctions-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2359,9 +2319,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 155px, 186px"}
-                        src={
-                          "/assets/media/selling-options-background.27e-y4roddu-g.png"
-                        }
+                        src={"/assets/media/selling-options-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2386,9 +2344,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 166px, 199px"}
-                        src={
-                          "/assets/media/selling-options-foreground.3kzat7nk50fzv.png"
-                        }
+                        src={"/assets/media/selling-options-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2443,9 +2399,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 268px, 322px"}
-                        src={
-                          "/assets/media/marketplace-background.1owc5_71i0qld.png"
-                        }
+                        src={"/assets/media/marketplace-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2470,9 +2424,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 196px, 235px"}
-                        src={
-                          "/assets/media/marketplace-foreground.0aez3pxs9z1e7.png"
-                        }
+                        src={"/assets/media/marketplace-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2527,9 +2479,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 257px, 308px"}
-                        src={
-                          "/assets/media/operating-modes-background.0ot00epw4s457.png"
-                        }
+                        src={"/assets/media/operating-modes-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2554,9 +2504,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 239px, 287px"}
-                        src={
-                          "/assets/media/operating-modes-foreground.1h79zzdja8y7u.png"
-                        }
+                        src={"/assets/media/operating-modes-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2612,7 +2560,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 263px, 315px"}
                         src={
-                          "/assets/media/dealerships-integration-background.1of4rrd_lqdze.png"
+                          "/assets/media/dealerships-integration-background.png"
                         }
                         unoptimized
                       />
@@ -2639,7 +2587,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 265px, 318px"}
                         src={
-                          "/assets/media/dealerships-integration-foreground.1lbnl7ocetzr7.png"
+                          "/assets/media/dealerships-integration-foreground.png"
                         }
                         unoptimized
                       />
@@ -2697,9 +2645,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 250px, 300px"}
-                        src={
-                          "/assets/media/phone-apps-background.41jb17gnpwvrz.png"
-                        }
+                        src={"/assets/media/phone-apps-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2724,9 +2670,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 97px, 117px"}
-                        src={
-                          "/assets/media/phone-apps-foreground.33_cq9lwwem5k.png"
-                        }
+                        src={"/assets/media/phone-apps-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2781,9 +2725,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/physical-lots-background.0qfp8lth4tcah.png"
-                        }
+                        src={"/assets/media/physical-lots-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2808,9 +2750,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 226px, 272px"}
-                        src={
-                          "/assets/media/physical-lots-foreground.1ebl9vrg1h7lc.png"
-                        }
+                        src={"/assets/media/physical-lots-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2865,9 +2805,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 240px, 288px"}
-                        src={
-                          "/assets/media/showrooms-background.43_bctf14a74m.png"
-                        }
+                        src={"/assets/media/showrooms-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2892,9 +2830,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 197px, 236px"}
-                        src={
-                          "/assets/media/showrooms-foreground.0bdzkozbdryk8.png"
-                        }
+                        src={"/assets/media/showrooms-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2950,7 +2886,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 268px, 322px"}
                         src={
-                          "/assets/media/management-background.27wpu41xmb_tb.png"
+                          "/assets/media/used-vehicles-management-background.png"
                         }
                         unoptimized
                       />
@@ -2977,7 +2913,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 139px, 166px"}
                         src={
-                          "/assets/media/management-foreground.3m977sq647c0z.png"
+                          "/assets/media/used-vehicles-management-foreground.png"
                         }
                         unoptimized
                       />
@@ -3033,9 +2969,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/photography-background.2qfq1pvu91-ng.png"
-                        }
+                        src={"/assets/media/photography-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3060,9 +2994,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 268px, 321px"}
-                        src={
-                          "/assets/media/photography-foreground.2yt19-widmvrq.png"
-                        }
+                        src={"/assets/media/photography-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3118,7 +3050,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 271px, 325px"}
                         src={
-                          "/assets/media/creator-background.1x84-fikfo0f8.png"
+                          "/assets/media/used-vehicles-creator-background.png"
                         }
                         unoptimized
                       />
@@ -3145,7 +3077,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 268px, 322px"}
                         src={
-                          "/assets/media/creator-foreground.2ryoqaja4e6eh.png"
+                          "/assets/media/used-vehicles-creator-foreground.png"
                         }
                         unoptimized
                       />
@@ -3201,9 +3133,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 268px, 322px"}
-                        src={
-                          "/assets/media/payments-background.3pk7ipo4h_5xu.png"
-                        }
+                        src={"/assets/media/payments-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3228,9 +3158,7 @@ export default function ScriptsUsedVehiclesPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 272px, 327px"}
-                        src={
-                          "/assets/media/payments-foreground.30e1ns0vw99ci.png"
-                        }
+                        src={"/assets/media/payments-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3286,7 +3214,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 229px, 275px"}
                         src={
-                          "/assets/media/support-background.27vl77brt7r14.png"
+                          "/assets/media/support-background-used-vehicles.png"
                         }
                         unoptimized
                       />
@@ -3313,7 +3241,7 @@ export default function ScriptsUsedVehiclesPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 209px, 251px"}
                         src={
-                          "/assets/media/support-foreground.2vy4cz7f66x-y.png"
+                          "/assets/media/support-foreground-used-vehicles.png"
                         }
                         unoptimized
                       />
@@ -3415,7 +3343,7 @@ export default function ScriptsUsedVehiclesPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/used-vehicles-banner.0erkc0uxmciej.png"}
+                  src={"/assets/media/used-vehicles-banner.png"}
                   fill
                   unoptimized
                 />
@@ -3429,7 +3357,7 @@ export default function ScriptsUsedVehiclesPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/used-vehicles-banner.0erkc0uxmciej.png"}
+                  src={"/assets/media/used-vehicles-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3547,7 +3475,7 @@ export default function ScriptsUsedVehiclesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3696,7 +3624,7 @@ export default function ScriptsUsedVehiclesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3849,7 +3777,7 @@ export default function ScriptsUsedVehiclesPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                      src={"/assets/media/advanced-garages-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -4030,7 +3958,7 @@ export default function ScriptsUsedVehiclesPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

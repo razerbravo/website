@@ -186,9 +186,7 @@ export default function ScriptsVehicleMileagePage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={
-                        "/assets/media/vehicle-mileage-banner.2kcat1njjqswa.png"
-                      }
+                      src={"/assets/media/vehicle-mileage-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -224,7 +222,7 @@ export default function ScriptsVehicleMileagePage() {
                   height={1483}
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
-                  src={"/assets/media/vehicle-silhouette.1kx9qcvef65dt.png"}
+                  src={"/assets/media/vehicle-silhouette.png"}
                   unoptimized
                 />
               </picture>
@@ -243,7 +241,7 @@ export default function ScriptsVehicleMileagePage() {
                     height={430}
                     decoding={"async"}
                     style={{ color: "transparent" } as CSSProperties}
-                    src={"/assets/media/odometer.0prvuxbapqa5s.png"}
+                    src={"/assets/media/odometer.png"}
                     unoptimized
                   />
                 </picture>
@@ -706,9 +704,7 @@ export default function ScriptsVehicleMileagePage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/persistent-distance-background.431wvqp717wvk.png"
-                        }
+                        src={"/assets/media/persistent-distance-background.png"}
                         unoptimized
                       />
                     </div>
@@ -733,9 +729,7 @@ export default function ScriptsVehicleMileagePage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 141px, 169px"}
-                        src={
-                          "/assets/media/persistent-distance-foreground.2_1uemu32y5l5.png"
-                        }
+                        src={"/assets/media/persistent-distance-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -795,9 +789,7 @@ export default function ScriptsVehicleMileagePage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/units-positions-background.153fjidfgh_3i.png"
-                        }
+                        src={"/assets/media/units-positions-background.png"}
                         unoptimized
                       />
                     </div>
@@ -822,9 +814,7 @@ export default function ScriptsVehicleMileagePage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 245px, 294px"}
-                        src={
-                          "/assets/media/units-positions-foreground.3eyjujceqg53w.png"
-                        }
+                        src={"/assets/media/units-positions-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -866,7 +856,7 @@ export default function ScriptsVehicleMileagePage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/integrations.0cdfmme2r2z81.png"}
+                    src={"/assets/media/integrations.png"}
                     unoptimized
                   />
                 </div>
@@ -965,7 +955,7 @@ export default function ScriptsVehicleMileagePage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/vehicle-mileage-banner.2kcat1njjqswa.png"}
+                  src={"/assets/media/vehicle-mileage-banner.png"}
                   fill
                   unoptimized
                 />
@@ -979,7 +969,7 @@ export default function ScriptsVehicleMileagePage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/vehicle-mileage-banner.2kcat1njjqswa.png"}
+                  src={"/assets/media/vehicle-mileage-banner.png"}
                   unoptimized
                 />
               </div>
@@ -1089,7 +1079,7 @@ export default function ScriptsVehicleMileagePage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_puinpfivftb_"} className={"I5dZBG_name"}>
@@ -1233,7 +1223,7 @@ export default function ScriptsVehicleMileagePage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_19uinpfivftb_"} className={"I5dZBG_name"}>
@@ -1383,9 +1373,7 @@ export default function ScriptsVehicleMileagePage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_1puinpfivftb_"} className={"I5dZBG_name"}>
@@ -1556,7 +1544,7 @@ export default function ScriptsVehicleMileagePage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />
