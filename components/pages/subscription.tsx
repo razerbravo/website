@@ -27,7 +27,7 @@ export default function SubscriptionPage() {
             data-strategy={"block"}
           >
             <div className={"w-full xl:!h-[540px] relative"}>
-              <div style={{ opacity: "0" } as CSSProperties}>
+              <div>
                 <div
                   className={
                     "block w-[120%] ml-[-10%] xl:w-[105%] xl:ml-[-2.5%]"
@@ -400,14 +400,7 @@ export default function SubscriptionPage() {
                 "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 mt-[50px]"
               }
             >
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div
                   className={"w-full flex gap-4 items-center justify-center"}
                 >
@@ -448,14 +441,7 @@ export default function SubscriptionPage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div
                   className={"w-full flex gap-4 items-center justify-center"}
                 >
@@ -504,14 +490,7 @@ export default function SubscriptionPage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div
                   className={"w-full flex gap-4 items-center justify-center"}
                 >
@@ -550,14 +529,7 @@ export default function SubscriptionPage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div
                   className={"w-full flex gap-4 items-center justify-center"}
                 >
@@ -616,14 +588,7 @@ export default function SubscriptionPage() {
                 "mt-20 grid grid-cols-1 gap-5 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
               }
             >
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -743,14 +708,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -859,14 +817,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -975,14 +926,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -1091,14 +1035,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -1209,14 +1146,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -1367,14 +1297,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -1525,14 +1448,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <Link
                   style={
                     {
@@ -1685,14 +1601,7 @@ export default function SubscriptionPage() {
                   </div>
                 </Link>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div
                   className={
                     "bg-gradient-to-b from-[#1e1e1e] to-transparent h-full rounded-2xl p-[1px] hidden lg:block"

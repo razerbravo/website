@@ -27,7 +27,7 @@ export default function HomePage() {
             data-strategy={"block"}
           >
             <div className={"w-full xl:min-h-[375px]"}>
-              <div style={{ opacity: "0" } as CSSProperties}>
+              <div>
                 <div
                   className={
                     "relative w-full text-center xl:w-1/2 xl:text-left"
@@ -243,12 +243,6 @@ export default function HomePage() {
               <div
                 className={
                   "absolute right-[-10px] top-[-10px] hidden h-[428px] w-[760px] xl:block"
-                }
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateX(40px)",
-                  } as CSSProperties
                 }
               >
                 <div className={"herov2-vimage relative h-full w-full isolate"}>
@@ -803,15 +797,7 @@ export default function HomePage() {
                 data-floating-scrollbar={"hidden"}
                 tabIndex={0}
               >
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -970,15 +956,7 @@ export default function HomePage() {
                     </div>
                   </Link>
                 </li>
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -1137,15 +1115,7 @@ export default function HomePage() {
                     </div>
                   </Link>
                 </li>
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -1415,15 +1385,7 @@ export default function HomePage() {
                 data-floating-scrollbar={"hidden"}
                 tabIndex={0}
               >
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -1591,15 +1553,7 @@ export default function HomePage() {
                     </div>
                   </Link>
                 </li>
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -1758,15 +1712,7 @@ export default function HomePage() {
                     </div>
                   </Link>
                 </li>
-                <li
-                  className={"-0Y6Wq_card"}
-                  style={
-                    {
-                      opacity: "0",
-                      transform: "translateY(25px)",
-                    } as CSSProperties
-                  }
-                >
+                <li className={"-0Y6Wq_card"}>
                   <Link
                     style={
                       {
@@ -2022,14 +1968,7 @@ export default function HomePage() {
                 "grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4 auto-rows-fr"
               }
             >
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div className={"flex w-full justify-center gap-4 items-start"}>
                   <div
                     className={
@@ -2084,14 +2023,7 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div className={"flex w-full justify-center gap-4 items-start"}>
                   <div
                     className={
@@ -2144,14 +2076,7 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div className={"flex w-full justify-center gap-4 items-start"}>
                   <div
                     className={
@@ -2203,14 +2128,7 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
-              <div
-                style={
-                  {
-                    opacity: "0",
-                    transform: "translateY(25px)",
-                  } as CSSProperties
-                }
-              >
+              <div>
                 <div className={"flex w-full justify-center gap-4 items-start"}>
                   <div
                     className={
