@@ -229,7 +229,7 @@ export default function GiftCardsGiftCard10Page() {
                       sizes={
                         "(max-width: 767px) calc(100vw - 44px), (min-width: 1320px) 900px, 70vw"
                       }
-                      src={"/assets/media/giftcard-10-banner.1p3eq8j2wmuue.png"}
+                      src={"/assets/media/gift-card-10-banner.png"}
                       unoptimized
                     />
                   </div>
@@ -927,7 +927,7 @@ export default function GiftCardsGiftCard10Page() {
                       sizes={
                         "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
                       }
-                      src={"/assets/media/giftcard-25-banner.28ol9lldcroue.png"}
+                      src={"/assets/media/gift-card-25-banner.png"}
                       unoptimized
                     />
                     <h3
@@ -1098,7 +1098,7 @@ export default function GiftCardsGiftCard10Page() {
                       sizes={
                         "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
                       }
-                      src={"/assets/media/giftcard-50-banner.2jkrvd5z88ppc.png"}
+                      src={"/assets/media/gift-card-50-banner.png"}
                       unoptimized
                     />
                     <h3
@@ -1269,9 +1269,7 @@ export default function GiftCardsGiftCard10Page() {
                       sizes={
                         "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
                       }
-                      src={
-                        "/assets/media/giftcard-100-banner.365iqtpjpdkm4.png"
-                      }
+                      src={"/assets/media/gift-card-100-banner.png"}
                       unoptimized
                     />
                     <h3
@@ -1436,7 +1434,7 @@ export default function GiftCardsGiftCard10Page() {
               decoding={"async"}
               className={"_36y1ma_finalLogo"}
               style={{ color: "transparent" } as CSSProperties}
-              src={"/assets/media/jg-logo-sq-white.2ztzm10xx2oux.png"}
+              src={"/assets/media/jg-logo-sq-white.png"}
               unoptimized
             />
             <h2>{"£10 Gift Card"}</h2>
@@ -1599,7 +1597,7 @@ export default function GiftCardsGiftCard10Page() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

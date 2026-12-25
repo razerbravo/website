@@ -60,7 +60,7 @@ export default function GiftCardsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/giftcard-10-banner.1p3eq8j2wmuue.png"}
+                  src={"/assets/media/gift-card-10-banner.png"}
                   unoptimized
                 />
               </div>
@@ -148,7 +148,7 @@ export default function GiftCardsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/giftcard-25-banner.28ol9lldcroue.png"}
+                  src={"/assets/media/gift-card-25-banner.png"}
                   unoptimized
                 />
               </div>
@@ -236,7 +236,7 @@ export default function GiftCardsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/giftcard-50-banner.2jkrvd5z88ppc.png"}
+                  src={"/assets/media/gift-card-50-banner.png"}
                   unoptimized
                 />
               </div>
@@ -324,7 +324,7 @@ export default function GiftCardsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/giftcard-100-banner.365iqtpjpdkm4.png"}
+                  src={"/assets/media/gift-card-100-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3532,7 +3532,7 @@ export default function GiftCardsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/ocrp-white.1y2_4m6f5xkw6.png"}
+                src={"/assets/media/ocrp-white.png"}
                 unoptimized
               />
               <Image
@@ -3546,7 +3546,7 @@ export default function GiftCardsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/qbcore-white.148v-t2qki0rw.png"}
+                src={"/assets/media/qbcore-white.png"}
                 unoptimized
               />
               <Image
@@ -3560,7 +3560,7 @@ export default function GiftCardsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 100px, 75px"}
-                src={"/assets/media/wasabi-white.2l9wbaxa5jqeb.png"}
+                src={"/assets/media/wasabi-white.png"}
                 unoptimized
               />
               <Image
@@ -3574,7 +3574,7 @@ export default function GiftCardsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 75px, 50px"}
-                src={"/assets/media/lb-white.2likxuqo7gkjm.png"}
+                src={"/assets/media/lb-white.png"}
                 unoptimized
               />
             </div>

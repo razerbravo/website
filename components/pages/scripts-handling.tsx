@@ -309,7 +309,7 @@ export default function ScriptsHandlingPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={"/assets/media/handling-banner.32up-ohnump3u.png"}
+                      src={"/assets/media/handling-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -337,9 +337,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-banner.32up-ohnump3u.png"
-                          }
+                          src={"/assets/media/handling-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -362,9 +360,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-1.28jk-3o2ujmg_.png"
-                          }
+                          src={"/assets/media/handling-screenshot-01.png"}
                           unoptimized
                         />
                       </picture>
@@ -387,9 +383,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-2.2jgrj6rkrr4zz.png"
-                          }
+                          src={"/assets/media/handling-screenshot-02.png"}
                           unoptimized
                         />
                       </picture>
@@ -412,9 +406,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-3.136qu8_wyxqpb.png"
-                          }
+                          src={"/assets/media/handling-screenshot-03.png"}
                           unoptimized
                         />
                       </picture>
@@ -437,9 +429,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-4.3j0ejyopuq8v9.png"
-                          }
+                          src={"/assets/media/handling-screenshot-04.png"}
                           unoptimized
                         />
                       </picture>
@@ -462,9 +452,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-5.0k3k8qs8b9x1a.png"
-                          }
+                          src={"/assets/media/handling-screenshot-05.png"}
                           unoptimized
                         />
                       </picture>
@@ -487,9 +475,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-6.3zt9qvcn1wf84.png"
-                          }
+                          src={"/assets/media/handling-screenshot-06.png"}
                           unoptimized
                         />
                       </picture>
@@ -512,9 +498,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-7.1axtyhlbegu6s.png"
-                          }
+                          src={"/assets/media/handling-screenshot-07.png"}
                           unoptimized
                         />
                       </picture>
@@ -537,9 +521,7 @@ export default function ScriptsHandlingPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/handling-screenshot-8.42ze6nvbxok2r.png"
-                          }
+                          src={"/assets/media/handling-screenshot-08.png"}
                           unoptimized
                         />
                       </picture>
@@ -577,7 +559,7 @@ export default function ScriptsHandlingPage() {
                       height={2922}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-editor.0gewlu4gn2p7w.webp"}
+                      src={"/assets/media/hero-editor.webp"}
                       unoptimized
                     />
                   </picture>
@@ -600,7 +582,7 @@ export default function ScriptsHandlingPage() {
                       height={846}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-telemetry.2v1zkwq3yqqhj.webp"}
+                      src={"/assets/media/hero-telemetry.webp"}
                       unoptimized
                     />
                   </picture>
@@ -1433,9 +1415,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-1.28jk-3o2ujmg_.png"
-                    }
+                    src={"/assets/media/handling-screenshot-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1484,9 +1464,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-2.2jgrj6rkrr4zz.png"
-                    }
+                    src={"/assets/media/handling-screenshot-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1535,9 +1513,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-3.136qu8_wyxqpb.png"
-                    }
+                    src={"/assets/media/handling-screenshot-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1586,9 +1562,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-4.3j0ejyopuq8v9.png"
-                    }
+                    src={"/assets/media/handling-screenshot-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1637,9 +1611,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-5.0k3k8qs8b9x1a.png"
-                    }
+                    src={"/assets/media/handling-screenshot-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1688,9 +1660,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-6.3zt9qvcn1wf84.png"
-                    }
+                    src={"/assets/media/handling-screenshot-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -1739,9 +1709,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-7.1axtyhlbegu6s.png"
-                    }
+                    src={"/assets/media/handling-screenshot-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -1790,9 +1758,7 @@ export default function ScriptsHandlingPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/handling-screenshot-8.42ze6nvbxok2r.png"
-                    }
+                    src={"/assets/media/handling-screenshot-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -1863,9 +1829,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 254px, 305px"}
-                        src={
-                          "/assets/media/real-time-background.2xyuyphxo6gj8.png"
-                        }
+                        src={"/assets/media/real-time-background.png"}
                         unoptimized
                       />
                     </div>
@@ -1890,9 +1854,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 267px, 320px"}
-                        src={
-                          "/assets/media/real-time-foreground.093y2hk_oc__f.png"
-                        }
+                        src={"/assets/media/real-time-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -1949,9 +1911,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 253px, 304px"}
-                        src={
-                          "/assets/media/guided-background.3lkghcsz5_8x1.png"
-                        }
+                        src={"/assets/media/guided-background.png"}
                         unoptimized
                       />
                     </div>
@@ -1976,9 +1936,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 266px, 319px"}
-                        src={
-                          "/assets/media/guided-foreground.0697w185bd3bx.png"
-                        }
+                        src={"/assets/media/guided-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2033,9 +1991,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 234px, 281px"}
-                        src={
-                          "/assets/media/simplified-background.1cy-p1bl31rsm.png"
-                        }
+                        src={"/assets/media/simplified-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2060,9 +2016,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 175px, 210px"}
-                        src={
-                          "/assets/media/simplified-foreground.0p498dqs8380o.png"
-                        }
+                        src={"/assets/media/simplified-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2104,7 +2058,7 @@ export default function ScriptsHandlingPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/telemetry.1s1g-sxxyrc6n.png"}
+                    src={"/assets/media/telemetry.png"}
                     unoptimized
                   />
                 </div>
@@ -2157,7 +2111,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 255px, 306px"}
-                        src={"/assets/media/flags-background.41tn89jitrjke.png"}
+                        src={"/assets/media/flags-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2182,7 +2136,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 288px, 345px"}
-                        src={"/assets/media/flags-foreground.201icyhs18gvw.png"}
+                        src={"/assets/media/flags-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2237,9 +2191,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 259px, 311px"}
-                        src={
-                          "/assets/media/profiles-background.1bdie14cm52lk.png"
-                        }
+                        src={"/assets/media/profiles-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2264,9 +2216,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 293px, 352px"}
-                        src={
-                          "/assets/media/profiles-foreground.0zehvzt8_s5t4.png"
-                        }
+                        src={"/assets/media/profiles-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2321,9 +2271,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 271px, 325px"}
-                        src={
-                          "/assets/media/exporting-background.2zvxavw2k7m8x.png"
-                        }
+                        src={"/assets/media/exporting-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2348,9 +2296,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 207px, 249px"}
-                        src={
-                          "/assets/media/exporting-foreground.21zqzn8ii5ci0.png"
-                        }
+                        src={"/assets/media/exporting-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2405,9 +2351,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 275px, 330px"}
-                        src={
-                          "/assets/media/mechanic-background.1h1b7wsqcp5jm.png"
-                        }
+                        src={"/assets/media/mechanic-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2432,9 +2376,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 287px, 345px"}
-                        src={
-                          "/assets/media/mechanic-foreground.335jr-uvvchbl.png"
-                        }
+                        src={"/assets/media/mechanic-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2476,7 +2418,7 @@ export default function ScriptsHandlingPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/performance.0z-fmvxq782hp.png"}
+                    src={"/assets/media/handling-resource-monitor.png"}
                     unoptimized
                   />
                 </div>
@@ -2529,9 +2471,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 257px, 309px"}
-                        src={
-                          "/assets/media/support-background.3wo1cyybgvcrg.png"
-                        }
+                        src={"/assets/media/support-background-dealerships.png"}
                         unoptimized
                       />
                     </div>
@@ -2556,9 +2496,7 @@ export default function ScriptsHandlingPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 217px, 260px"}
-                        src={
-                          "/assets/media/support-foreground.3w9vc-529fq5b.png"
-                        }
+                        src={"/assets/media/support-foreground-dealerships.png"}
                         unoptimized
                       />
                     </div>
@@ -2697,7 +2635,7 @@ export default function ScriptsHandlingPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/handling-banner.32up-ohnump3u.png"}
+                  src={"/assets/media/handling-banner.png"}
                   fill
                   unoptimized
                 />
@@ -2711,7 +2649,7 @@ export default function ScriptsHandlingPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/handling-banner.32up-ohnump3u.png"}
+                  src={"/assets/media/handling-banner.png"}
                   unoptimized
                 />
               </div>
@@ -2829,7 +2767,7 @@ export default function ScriptsHandlingPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -2974,7 +2912,7 @@ export default function ScriptsHandlingPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3124,9 +3062,7 @@ export default function ScriptsHandlingPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3297,7 +3233,7 @@ export default function ScriptsHandlingPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

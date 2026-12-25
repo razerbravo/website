@@ -270,7 +270,7 @@ export default function ScriptsDealershipsPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -298,9 +298,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/dealerships-banner.16worjaga-6iy.png"
-                          }
+                          src={"/assets/media/dealerships-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -323,7 +321,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-1.2fmq2cz4tu3lg.png"}
+                          src={"/assets/media/dealership-vehicle-01.png"}
                           unoptimized
                         />
                       </picture>
@@ -346,7 +344,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-2.3lg4oh8mk62fi.png"}
+                          src={"/assets/media/dealership-vehicle-02.png"}
                           unoptimized
                         />
                       </picture>
@@ -369,7 +367,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-3.13yu4h1pkgh6m.png"}
+                          src={"/assets/media/dealership-vehicle-03.png"}
                           unoptimized
                         />
                       </picture>
@@ -392,7 +390,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-4.0xlpl9524z9yg.png"}
+                          src={"/assets/media/dealership-vehicle-04.png"}
                           unoptimized
                         />
                       </picture>
@@ -415,7 +413,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-5.0y9r_am2n66fc.png"}
+                          src={"/assets/media/dealership-vehicle-05.png"}
                           unoptimized
                         />
                       </picture>
@@ -438,7 +436,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-6.3-ot0i2b0hckm.png"}
+                          src={"/assets/media/dealership-vehicle-06.png"}
                           unoptimized
                         />
                       </picture>
@@ -461,7 +459,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-7.12s2m7iwi5926.png"}
+                          src={"/assets/media/dealership-vehicle-07.png"}
                           unoptimized
                         />
                       </picture>
@@ -484,7 +482,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-8.3w07qi6vqn8rp.png"}
+                          src={"/assets/media/dealership-vehicle-08.png"}
                           unoptimized
                         />
                       </picture>
@@ -507,7 +505,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/dealer-9.0k-9ah200261o.png"}
+                          src={"/assets/media/dealership-vehicle-09.png"}
                           unoptimized
                         />
                       </picture>
@@ -530,9 +528,7 @@ export default function ScriptsDealershipsPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/12-advancedgarages.3bnjxe2-cqcyj.png"
-                          }
+                          src={"/assets/media/advanced-garages-thumbnail.png"}
                           unoptimized
                         />
                       </picture>
@@ -570,7 +566,7 @@ export default function ScriptsDealershipsPage() {
                       height={3048}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-categories.0jg6u06_0zrgi.webp"}
+                      src={"/assets/media/hero-categories.webp"}
                       unoptimized
                     />
                   </picture>
@@ -593,7 +589,7 @@ export default function ScriptsDealershipsPage() {
                       height={2286}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-map.3i45uf0b3v--j.webp"}
+                      src={"/assets/media/dealerships-map.webp"}
                       unoptimized
                     />
                   </picture>
@@ -616,7 +612,7 @@ export default function ScriptsDealershipsPage() {
                       height={2319}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={"/assets/media/hero-dashboard.3l1_-sdx__fl1.webp"}
+                      src={"/assets/media/hero-dashboard.webp"}
                       unoptimized
                     />
                   </picture>
@@ -1374,7 +1370,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-1.2fmq2cz4tu3lg.png"}
+                    src={"/assets/media/dealership-vehicle-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1423,7 +1419,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-2.3lg4oh8mk62fi.png"}
+                    src={"/assets/media/dealership-vehicle-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1472,7 +1468,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-3.13yu4h1pkgh6m.png"}
+                    src={"/assets/media/dealership-vehicle-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1521,7 +1517,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-4.0xlpl9524z9yg.png"}
+                    src={"/assets/media/dealership-vehicle-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1570,7 +1566,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-5.0y9r_am2n66fc.png"}
+                    src={"/assets/media/dealership-vehicle-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1619,7 +1615,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-6.3-ot0i2b0hckm.png"}
+                    src={"/assets/media/dealership-vehicle-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -1668,7 +1664,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-7.12s2m7iwi5926.png"}
+                    src={"/assets/media/dealership-vehicle-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -1717,7 +1713,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-8.3w07qi6vqn8rp.png"}
+                    src={"/assets/media/dealership-vehicle-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -1766,7 +1762,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/dealer-9.0k-9ah200261o.png"}
+                    src={"/assets/media/dealership-vehicle-09.png"}
                     unoptimized
                   />
                 </picture>
@@ -1815,7 +1811,7 @@ export default function ScriptsDealershipsPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/12-advancedgarages.3bnjxe2-cqcyj.png"}
+                    src={"/assets/media/advanced-garages-thumbnail.png"}
                     unoptimized
                   />
                 </picture>
@@ -1886,9 +1882,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 247px, 296px"}
-                        src={
-                          "/assets/media/modern-ui-background.2447pmy8bkexb.png"
-                        }
+                        src={"/assets/media/modern-ui-background.png"}
                         unoptimized
                       />
                     </div>
@@ -1913,9 +1907,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 198px, 238px"}
-                        src={
-                          "/assets/media/modern-ui-foreground.3o9c7hunnqkyo.png"
-                        }
+                        src={"/assets/media/modern-ui-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -1970,9 +1962,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 182px, 218px"}
-                        src={
-                          "/assets/media/public-owned-background.3fuvpy-5v-p0n.png"
-                        }
+                        src={"/assets/media/public-owned-background.png"}
                         unoptimized
                       />
                     </div>
@@ -1997,9 +1987,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 139px, 167px"}
-                        src={
-                          "/assets/media/public-owned-foreground.07lrb8c3r9l69.png"
-                        }
+                        src={"/assets/media/public-owned-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2054,9 +2042,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 274px, 329px"}
-                        src={
-                          "/assets/media/creator-background.2ssb11whwaz0y.png"
-                        }
+                        src={"/assets/media/dealerships-creator-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2081,9 +2067,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 218px, 262px"}
-                        src={
-                          "/assets/media/creator-foreground.2frnrd5or-miy.png"
-                        }
+                        src={"/assets/media/dealerships-creator-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2138,9 +2122,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 169px, 203px"}
-                        src={
-                          "/assets/media/interactions-background.42kl8e645t3dg.png"
-                        }
+                        src={"/assets/media/interactions-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2165,9 +2147,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 200px, 240px"}
-                        src={
-                          "/assets/media/interactions-foreground.3v3ey2c4hplxq.png"
-                        }
+                        src={"/assets/media/interactions-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2222,9 +2202,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/display-vehicles-background.13jqe6v1p965k.png"
-                        }
+                        src={"/assets/media/display-vehicles-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2249,9 +2227,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 233px, 279px"}
-                        src={
-                          "/assets/media/display-vehicles-foreground.283f9x9_vage6.png"
-                        }
+                        src={"/assets/media/display-vehicles-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2306,9 +2282,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 172px, 207px"}
-                        src={
-                          "/assets/media/direct-sales-background.42t50idt4ikkw.png"
-                        }
+                        src={"/assets/media/direct-sales-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2333,9 +2307,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 233px, 280px"}
-                        src={
-                          "/assets/media/direct-sales-foreground.1vsu3y0321oh9.png"
-                        }
+                        src={"/assets/media/direct-sales-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2390,9 +2362,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/stock-delivery-background.1n8rkf2s2242u.png"
-                        }
+                        src={"/assets/media/stock-delivery-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2417,9 +2387,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 133px, 159px"}
-                        src={
-                          "/assets/media/stock-delivery-foreground.2ivzb3h7kp8mh.png"
-                        }
+                        src={"/assets/media/stock-delivery-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2474,9 +2442,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 248px, 298px"}
-                        src={
-                          "/assets/media/vehicle-colours-background.439ics7ekui0l.png"
-                        }
+                        src={"/assets/media/vehicle-colours-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2501,9 +2467,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 125px, 150px"}
-                        src={
-                          "/assets/media/vehicle-colours-foreground.316mzom-5tpk7.png"
-                        }
+                        src={"/assets/media/vehicle-colours-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2558,9 +2522,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 255px, 306px"}
-                        src={
-                          "/assets/media/financing-background.43vs606snmoaa.png"
-                        }
+                        src={"/assets/media/financing-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2585,9 +2547,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 227px, 273px"}
-                        src={
-                          "/assets/media/financing-foreground.2_95tdo22815u.png"
-                        }
+                        src={"/assets/media/financing-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2642,9 +2602,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 256px, 307px"}
-                        src={
-                          "/assets/media/coupons-background.3y7qtxrwt23wi.png"
-                        }
+                        src={"/assets/media/coupons-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2669,9 +2627,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 132px, 158px"}
-                        src={
-                          "/assets/media/coupons-foreground.367nd72fwh_jq.png"
-                        }
+                        src={"/assets/media/coupons-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2726,9 +2682,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 246px, 295px"}
-                        src={
-                          "/assets/media/custom-payments-background.1f504x8xybrht.png"
-                        }
+                        src={"/assets/media/custom-payments-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2753,9 +2707,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/custom-payments-foreground.1ngphn9r5tc0g.png"
-                        }
+                        src={"/assets/media/custom-payments-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2810,9 +2762,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 262px, 314px"}
-                        src={
-                          "/assets/media/reporting-background.3vgfsl_741q5y.png"
-                        }
+                        src={"/assets/media/reporting-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2837,9 +2787,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/reporting-foreground.2cuz6bjusfigq.png"
-                        }
+                        src={"/assets/media/reporting-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2881,7 +2829,7 @@ export default function ScriptsDealershipsPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/performance.1ui549sktl4gk.png"}
+                    src={"/assets/media/dealerships-resource-monitor.png"}
                     unoptimized
                   />
                 </div>
@@ -2934,9 +2882,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 257px, 309px"}
-                        src={
-                          "/assets/media/support-background.3wo1cyybgvcrg.png"
-                        }
+                        src={"/assets/media/support-background-dealerships.png"}
                         unoptimized
                       />
                     </div>
@@ -2961,9 +2907,7 @@ export default function ScriptsDealershipsPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 217px, 260px"}
-                        src={
-                          "/assets/media/support-foreground.3w9vc-529fq5b.png"
-                        }
+                        src={"/assets/media/support-foreground-dealerships.png"}
                         unoptimized
                       />
                     </div>
@@ -3102,7 +3046,7 @@ export default function ScriptsDealershipsPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                  src={"/assets/media/dealerships-banner.png"}
                   fill
                   unoptimized
                 />
@@ -3116,7 +3060,7 @@ export default function ScriptsDealershipsPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                  src={"/assets/media/dealerships-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3236,7 +3180,7 @@ export default function ScriptsDealershipsPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3388,9 +3332,7 @@ export default function ScriptsDealershipsPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3541,7 +3483,7 @@ export default function ScriptsDealershipsPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                      src={"/assets/media/advanced-garages-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3714,7 +3656,7 @@ export default function ScriptsDealershipsPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

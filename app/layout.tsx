@@ -2,13 +2,29 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
+import { jetBrainsMono, plusJakartaSans } from "@/lib/fonts";
 import "./globals.css";
 
+const title = "JG Scripts | QBCore, Qbox & ESX FiveM Scripts";
+const description =
+  "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.";
+
 export const metadata: Metadata = {
-  title: "JG Scripts | QBCore, Qbox & ESX FiveM Scripts",
-  description:
-    "JG Scripts makes the most popular premium vehicle scripts for your FiveM server, compatible with QBCore, Qbox & ESX.",
+  metadataBase: new URL("https://jgscripts.com"),
+  title,
+  description,
   icons: { icon: "/assets/favicon.ico" },
+  openGraph: {
+    title,
+    description,
+    images: [{ url: "/assets/media/og-image.png", width: 1920, height: 1080 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/assets/media/og-image.png"],
+  },
 };
 
 export default function RootLayout({
@@ -17,7 +33,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className="ijX6CW_variable ijX6CW_className"
+      className={`${plusJakartaSans.variable} ${plusJakartaSans.className} ${jetBrainsMono.variable}`}
       data-mantine-color-scheme="dark"
     >
       <body>

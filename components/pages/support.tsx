@@ -21,7 +21,7 @@ export default function SupportPage() {
           }
           style={{ color: "transparent" } as CSSProperties}
           sizes={"3000px"}
-          src={"/assets/media/hero-new-subtle.242cw26dnhaut.webp"}
+          src={"/assets/media/hero-new-subtle.webp"}
           unoptimized
         />
         <div

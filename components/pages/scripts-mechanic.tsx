@@ -269,7 +269,7 @@ export default function ScriptsMechanicPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -297,9 +297,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"
-                          }
+                          src={"/assets/media/mechanic-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -322,7 +320,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-1-min.3e7j5iszdksu3.png"}
+                          src={"/assets/media/mechanic-minute-01.png"}
                           unoptimized
                         />
                       </picture>
@@ -345,7 +343,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-2-min.3pw9bwjwiya7x.png"}
+                          src={"/assets/media/mechanic-minute-02.png"}
                           unoptimized
                         />
                       </picture>
@@ -368,7 +366,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-3-min.3h5uisjur6_q0.png"}
+                          src={"/assets/media/mechanic-minute-03.png"}
                           unoptimized
                         />
                       </picture>
@@ -391,7 +389,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-4-min.3_x7n6_1_recb.png"}
+                          src={"/assets/media/mechanic-minute-04.png"}
                           unoptimized
                         />
                       </picture>
@@ -414,7 +412,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-5-min.432fb2o2sop6s.png"}
+                          src={"/assets/media/mechanic-minute-05.png"}
                           unoptimized
                         />
                       </picture>
@@ -437,7 +435,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-6-min.2i1tden52moeb.png"}
+                          src={"/assets/media/mechanic-minute-06.png"}
                           unoptimized
                         />
                       </picture>
@@ -460,7 +458,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-7-min.0sfijnvk50qbg.png"}
+                          src={"/assets/media/mechanic-minute-07.png"}
                           unoptimized
                         />
                       </picture>
@@ -483,7 +481,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-8-min.0voiuqzzep-p7.png"}
+                          src={"/assets/media/mechanic-minute-08.png"}
                           unoptimized
                         />
                       </picture>
@@ -506,7 +504,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/mechanic-9-min.3esw36lota_yq.png"}
+                          src={"/assets/media/mechanic-minute-09.png"}
                           unoptimized
                         />
                       </picture>
@@ -529,9 +527,7 @@ export default function ScriptsMechanicPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/mechanic-10-min.0l2ukkzdxbkyc.png"
-                          }
+                          src={"/assets/media/mechanic-minute-10.png"}
                           unoptimized
                         />
                       </picture>
@@ -573,7 +569,7 @@ export default function ScriptsMechanicPage() {
                         height={2904}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-colours.27jhg_j-pvq9v.webp"}
+                        src={"/assets/media/hero-colours.webp"}
                         unoptimized
                       />
                     </picture>
@@ -599,7 +595,7 @@ export default function ScriptsMechanicPage() {
                         height={3072}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-cosmetics.0cwznt02ej46e.webp"}
+                        src={"/assets/media/hero-cosmetics.webp"}
                         unoptimized
                       />
                     </picture>
@@ -625,7 +621,7 @@ export default function ScriptsMechanicPage() {
                         height={1952}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-tablet.0_f9m4yuf9nmp.webp"}
+                        src={"/assets/media/hero-tablet.webp"}
                         unoptimized
                       />
                     </picture>
@@ -651,7 +647,7 @@ export default function ScriptsMechanicPage() {
                         height={1539}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-stance.0r67_qrbvd7y2.webp"}
+                        src={"/assets/media/hero-stance.webp"}
                         unoptimized
                       />
                     </picture>
@@ -677,7 +673,7 @@ export default function ScriptsMechanicPage() {
                         height={1818}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-lights.2xxlqnw0cznan.webp"}
+                        src={"/assets/media/hero-lights.webp"}
                         unoptimized
                       />
                     </picture>
@@ -1497,7 +1493,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-1-min.3e7j5iszdksu3.png"}
+                    src={"/assets/media/mechanic-minute-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1546,7 +1542,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-2-min.3pw9bwjwiya7x.png"}
+                    src={"/assets/media/mechanic-minute-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1595,7 +1591,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-3-min.3h5uisjur6_q0.png"}
+                    src={"/assets/media/mechanic-minute-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1644,7 +1640,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-4-min.3_x7n6_1_recb.png"}
+                    src={"/assets/media/mechanic-minute-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1693,7 +1689,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-5-min.432fb2o2sop6s.png"}
+                    src={"/assets/media/mechanic-minute-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1742,7 +1738,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-6-min.2i1tden52moeb.png"}
+                    src={"/assets/media/mechanic-minute-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -1791,7 +1787,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-7-min.0sfijnvk50qbg.png"}
+                    src={"/assets/media/mechanic-minute-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -1840,7 +1836,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-8-min.0voiuqzzep-p7.png"}
+                    src={"/assets/media/mechanic-minute-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -1889,7 +1885,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-9-min.3esw36lota_yq.png"}
+                    src={"/assets/media/mechanic-minute-09.png"}
                     unoptimized
                   />
                 </picture>
@@ -1938,7 +1934,7 @@ export default function ScriptsMechanicPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/mechanic-10-min.0l2ukkzdxbkyc.png"}
+                    src={"/assets/media/mechanic-minute-10.png"}
                     unoptimized
                   />
                 </picture>
@@ -2009,9 +2005,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 252px, 303px"}
-                        src={
-                          "/assets/media/cosmetics-background.0nrzwnhqq5i8j.png"
-                        }
+                        src={"/assets/media/cosmetics-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2036,9 +2030,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 194px, 233px"}
-                        src={
-                          "/assets/media/cosmetics-foreground.1d5bvjvdiq8fm.png"
-                        }
+                        src={"/assets/media/cosmetics-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2093,9 +2085,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 247px, 296px"}
-                        src={
-                          "/assets/media/respray-background.09dm_zbn9xdsp.png"
-                        }
+                        src={"/assets/media/respray-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2120,9 +2110,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 132px, 158px"}
-                        src={
-                          "/assets/media/respray-foreground.0y07dfnjbatl-.png"
-                        }
+                        src={"/assets/media/respray-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2177,9 +2165,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 286px, 343px"}
-                        src={
-                          "/assets/media/stance-background.0k81q1epbl9et.png"
-                        }
+                        src={"/assets/media/stance-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2204,9 +2190,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 139px, 167px"}
-                        src={
-                          "/assets/media/stance-foreground.3sh383md50lqi.png"
-                        }
+                        src={"/assets/media/stance-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2261,9 +2245,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 247px, 296px"}
-                        src={
-                          "/assets/media/servicing-background.1xc184ad2q81j.png"
-                        }
+                        src={"/assets/media/servicing-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2288,9 +2270,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 205px, 246px"}
-                        src={
-                          "/assets/media/servicing-foreground.18e--brqkx-6e.png"
-                        }
+                        src={"/assets/media/servicing-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2345,9 +2325,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 255px, 306px"}
-                        src={
-                          "/assets/media/upgrades-background.3dvnftb0a082s.png"
-                        }
+                        src={"/assets/media/upgrades-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2372,9 +2350,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 176px, 212px"}
-                        src={
-                          "/assets/media/upgrades-foreground.1n7pxy2slqzwr.png"
-                        }
+                        src={"/assets/media/upgrades-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2429,9 +2405,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 251px, 301px"}
-                        src={
-                          "/assets/media/manual-background.1qfe449fumyj9.png"
-                        }
+                        src={"/assets/media/manual-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2456,9 +2430,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 170px, 204px"}
-                        src={
-                          "/assets/media/manual-foreground.01p4rfmyp_91g.png"
-                        }
+                        src={"/assets/media/manual-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2513,7 +2485,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 251px, 301px"}
-                        src={"/assets/media/dyno-background.16fj3ljqk5f5p.png"}
+                        src={"/assets/media/dyno-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2538,7 +2510,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 220px, 264px"}
-                        src={"/assets/media/dyno-foreground.3r2-u67czoc3c.png"}
+                        src={"/assets/media/dyno-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2593,9 +2565,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 231px, 277px"}
-                        src={
-                          "/assets/media/invoices-background.2s5105rwrba96.png"
-                        }
+                        src={"/assets/media/invoices-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2620,9 +2590,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 231px, 277px"}
-                        src={
-                          "/assets/media/invoices-foreground.36qlexpf--y32.png"
-                        }
+                        src={"/assets/media/invoices-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2677,9 +2645,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 247px, 296px"}
-                        src={
-                          "/assets/media/management-background.2o3gpfgqcp80a.png"
-                        }
+                        src={"/assets/media/mechanic-management-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2704,9 +2670,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 149px, 178px"}
-                        src={
-                          "/assets/media/management-foreground.33g3fqwipb0g8.png"
-                        }
+                        src={"/assets/media/mechanic-management-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2761,9 +2725,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 278px, 333px"}
-                        src={
-                          "/assets/media/lighting-background.0t7gcp4v7hcga.png"
-                        }
+                        src={"/assets/media/lighting-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2788,9 +2750,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 193px, 232px"}
-                        src={
-                          "/assets/media/lighting-foreground.36lf7x6gnjrkd.png"
-                        }
+                        src={"/assets/media/lighting-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2845,7 +2805,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 286px, 343px"}
-                        src={"/assets/media/lifts-background.07ixwax2psyb0.png"}
+                        src={"/assets/media/lifts-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2870,7 +2830,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 44px, 53px"}
-                        src={"/assets/media/lifts-foreground.1_jkhcg7kcko-.png"}
+                        src={"/assets/media/lifts-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2925,7 +2885,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 235px, 282px"}
-                        src={"/assets/media/items-background.2uw9v0-a7dqhx.png"}
+                        src={"/assets/media/items-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2950,7 +2910,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 222px, 266px"}
-                        src={"/assets/media/items-foreground.2kaybcwuacahd.png"}
+                        src={"/assets/media/items-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3005,7 +2965,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 299px, 359px"}
-                        src={"/assets/media/sync-background.3tso9m9xd__6c.png"}
+                        src={"/assets/media/sync-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3030,7 +2990,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 223px, 268px"}
-                        src={"/assets/media/sync-foreground.3bf__0_s8-yj4.png"}
+                        src={"/assets/media/sync-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3085,9 +3045,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 237px, 284px"}
-                        src={
-                          "/assets/media/support-background.2da8udtxpmdbc.png"
-                        }
+                        src={"/assets/media/support-background-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -3112,9 +3070,7 @@ export default function ScriptsMechanicPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 205px, 246px"}
-                        src={
-                          "/assets/media/support-foreground.297j5whtpiksu.png"
-                        }
+                        src={"/assets/media/support-foreground-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -3253,7 +3209,7 @@ export default function ScriptsMechanicPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                  src={"/assets/media/mechanic-banner.png"}
                   fill
                   unoptimized
                 />
@@ -3267,7 +3223,7 @@ export default function ScriptsMechanicPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                  src={"/assets/media/mechanic-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3385,7 +3341,7 @@ export default function ScriptsMechanicPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3545,9 +3501,7 @@ export default function ScriptsMechanicPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3696,7 +3650,7 @@ export default function ScriptsMechanicPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                      src={"/assets/media/advanced-garages-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3867,7 +3821,7 @@ export default function ScriptsMechanicPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

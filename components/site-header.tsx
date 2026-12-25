@@ -370,7 +370,7 @@ export default function SiteHeader() {
                 className={"w-[44px] h-[44px]"}
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"44px"}
-                src={"/assets/media/jg-logo-sq-white.2ztzm10xx2oux.png"}
+                src={"/assets/media/jg-logo-sq-white.png"}
                 unoptimized
               />
             </Link>
@@ -417,7 +417,7 @@ export default function SiteHeader() {
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"16px"}
-                          src={"/assets/media/fivem-logo.3z4ae-5knzjru.png"}
+                          src={"/assets/media/fivem-logo.png"}
                           unoptimized
                         />
                         <span>

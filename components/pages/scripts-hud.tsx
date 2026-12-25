@@ -320,7 +320,7 @@ export default function ScriptsHudPage() {
                         className={"ZM7bOG_image"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                        src={"/assets/media/hud-banner.145dto1ui_3wv.png"}
+                        src={"/assets/media/hud-banner.png"}
                         unoptimized
                       />
                     </picture>
@@ -350,7 +350,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={"/assets/media/hud-banner.145dto1ui_3wv.png"}
+                            src={"/assets/media/hud-banner.png"}
                             unoptimized
                           />
                         </picture>
@@ -373,9 +373,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-land-speedometers.0nt0c_dddesnt.png"
-                            }
+                            src={"/assets/media/hud-land-speedometers.png"}
                             unoptimized
                           />
                         </picture>
@@ -398,9 +396,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-air-gauges.41ojfd_2plpts.png"
-                            }
+                            src={"/assets/media/hud-air-gauges.png"}
                             unoptimized
                           />
                         </picture>
@@ -423,9 +419,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/player-health-styles.22o3vgvkg-vkr.png"
-                            }
+                            src={"/assets/media/player-health-styles.png"}
                             unoptimized
                           />
                         </picture>
@@ -448,9 +442,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/special-speedometers.3r2zqtb-b7s_5.png"
-                            }
+                            src={"/assets/media/special-speedometers.png"}
                             unoptimized
                           />
                         </picture>
@@ -473,9 +465,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-0.15l2o71i4tgj3.png"
-                            }
+                            src={"/assets/media/hud-screenshot-00.png"}
                             unoptimized
                           />
                         </picture>
@@ -498,9 +488,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-1.1hrin4io2tw9g.png"
-                            }
+                            src={"/assets/media/hud-screenshot-01.png"}
                             unoptimized
                           />
                         </picture>
@@ -523,9 +511,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-2.0yrrebkbbqx-t.png"
-                            }
+                            src={"/assets/media/hud-screenshot-02.png"}
                             unoptimized
                           />
                         </picture>
@@ -548,9 +534,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-3.1gqk7sojrexe_.png"
-                            }
+                            src={"/assets/media/hud-screenshot-03.png"}
                             unoptimized
                           />
                         </picture>
@@ -573,9 +557,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-4.1pxar7k-z0lht.png"
-                            }
+                            src={"/assets/media/hud-screenshot-04.png"}
                             unoptimized
                           />
                         </picture>
@@ -598,9 +580,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-5.3ib9h761h-pzr.png"
-                            }
+                            src={"/assets/media/hud-screenshot-05.png"}
                             unoptimized
                           />
                         </picture>
@@ -623,9 +603,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={
-                              "/assets/media/hud-screenshot-6.344wewgbe1qzp.png"
-                            }
+                            src={"/assets/media/hud-screenshot-06.png"}
                             unoptimized
                           />
                         </picture>
@@ -648,7 +626,7 @@ export default function ScriptsHudPage() {
                             className={"ZM7bOG_thumbnailImage"}
                             style={{ color: "transparent" } as CSSProperties}
                             sizes={"84px"}
-                            src={"/assets/media/autoscale-ad.3dx6w3jfcw2yc.png"}
+                            src={"/assets/media/auto-scale-banner.png"}
                             unoptimized
                           />
                         </picture>
@@ -692,9 +670,7 @@ export default function ScriptsHudPage() {
                       height={1269}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={
-                        "/assets/media/hud-banner-cluster.0y_f96rc3-mq2.webp"
-                      }
+                      src={"/assets/media/hud-banner-cluster.webp"}
                       unoptimized
                     />
                   </picture>
@@ -720,9 +696,7 @@ export default function ScriptsHudPage() {
                       height={1269}
                       decoding={"async"}
                       style={{ color: "transparent" } as CSSProperties}
-                      src={
-                        "/assets/media/hud-instrument-extension.1-rvc-3zx09-o.webp"
-                      }
+                      src={"/assets/media/hud-instrument-extension.webp"}
                       unoptimized
                     />
                   </picture>
@@ -1475,9 +1449,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={
-                      "/assets/media/hud-land-speedometers.0nt0c_dddesnt.png"
-                    }
+                    src={"/assets/media/hud-land-speedometers.png"}
                     unoptimized
                   />
                 </picture>
@@ -1526,7 +1498,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-air-gauges.41ojfd_2plpts.png"}
+                    src={"/assets/media/hud-air-gauges.png"}
                     unoptimized
                   />
                 </picture>
@@ -1575,7 +1547,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/player-health-styles.22o3vgvkg-vkr.png"}
+                    src={"/assets/media/player-health-styles.png"}
                     unoptimized
                   />
                 </picture>
@@ -1624,7 +1596,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/special-speedometers.3r2zqtb-b7s_5.png"}
+                    src={"/assets/media/special-speedometers.png"}
                     unoptimized
                   />
                 </picture>
@@ -1673,7 +1645,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-0.15l2o71i4tgj3.png"}
+                    src={"/assets/media/hud-screenshot-00.png"}
                     unoptimized
                   />
                 </picture>
@@ -1722,7 +1694,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-1.1hrin4io2tw9g.png"}
+                    src={"/assets/media/hud-screenshot-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1771,7 +1743,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-2.0yrrebkbbqx-t.png"}
+                    src={"/assets/media/hud-screenshot-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1820,7 +1792,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-3.1gqk7sojrexe_.png"}
+                    src={"/assets/media/hud-screenshot-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1869,7 +1841,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-4.1pxar7k-z0lht.png"}
+                    src={"/assets/media/hud-screenshot-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1918,7 +1890,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-5.3ib9h761h-pzr.png"}
+                    src={"/assets/media/hud-screenshot-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1967,7 +1939,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/hud-screenshot-6.344wewgbe1qzp.png"}
+                    src={"/assets/media/hud-screenshot-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -2016,7 +1988,7 @@ export default function ScriptsHudPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/autoscale-ad.3dx6w3jfcw2yc.png"}
+                    src={"/assets/media/auto-scale-banner.png"}
                     unoptimized
                   />
                 </picture>
@@ -2092,9 +2064,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 167px, 201px"}
-                        src={
-                          "/assets/media/styles-background.2gd1owd0xyhtp.png"
-                        }
+                        src={"/assets/media/styles-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2119,9 +2089,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 163px, 196px"}
-                        src={
-                          "/assets/media/styles-foreground.2roafromum_oz.png"
-                        }
+                        src={"/assets/media/styles-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2181,9 +2149,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/layout-background.3yq0u1c6y78oq.png"
-                        }
+                        src={"/assets/media/layout-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2208,9 +2174,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 183px, 220px"}
-                        src={
-                          "/assets/media/layout-foreground.2khhrt4_f2ve_.png"
-                        }
+                        src={"/assets/media/layout-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2270,9 +2234,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 221px, 265px"}
-                        src={
-                          "/assets/media/player-status-background.3tz59_go7hlfy.png"
-                        }
+                        src={"/assets/media/player-status-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2297,9 +2259,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 267px, 321px"}
-                        src={
-                          "/assets/media/player-status-foreground.395o2b8gqoytp.png"
-                        }
+                        src={"/assets/media/player-status-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2359,9 +2319,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 229px, 275px"}
-                        src={
-                          "/assets/media/server-defaults-background.01k3u15kuzppv.png"
-                        }
+                        src={"/assets/media/server-defaults-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2386,9 +2344,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 237px, 284px"}
-                        src={
-                          "/assets/media/server-defaults-foreground.32gpqs27_v_f8.png"
-                        }
+                        src={"/assets/media/server-defaults-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2450,9 +2406,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 221px, 265px"}
-                        src={
-                          "/assets/media/presets-background.1xeo3lx_7-5wi.png"
-                        }
+                        src={"/assets/media/hud-presets-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2477,9 +2431,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 145px, 174px"}
-                        src={
-                          "/assets/media/presets-foreground.03zb_3tx-a3h3.png"
-                        }
+                        src={"/assets/media/hud-presets-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2539,9 +2491,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/scaling-background.1t0x4g7xqgf4e.png"
-                        }
+                        src={"/assets/media/scaling-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2566,9 +2516,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 185px, 222px"}
-                        src={
-                          "/assets/media/scaling-foreground.1tkwngeha1oci.png"
-                        }
+                        src={"/assets/media/scaling-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2628,9 +2576,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 216px, 259px"}
-                        src={
-                          "/assets/media/vehicle-controls-background.3gk-ae4vxqqg2.png"
-                        }
+                        src={"/assets/media/vehicle-controls-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2655,9 +2601,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 260px, 312px"}
-                        src={
-                          "/assets/media/vehicle-controls-foreground.05v18l5l71afy.png"
-                        }
+                        src={"/assets/media/vehicle-controls-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2717,9 +2661,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 226px, 272px"}
-                        src={
-                          "/assets/media/weapon-background.2-5k279tznhk_.png"
-                        }
+                        src={"/assets/media/weapon-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2744,9 +2686,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 236px, 283px"}
-                        src={
-                          "/assets/media/weapon-foreground.2bwhkx2uo3ca_.png"
-                        }
+                        src={"/assets/media/weapon-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2804,9 +2744,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 266px, 320px"}
-                        src={
-                          "/assets/media/postals-background.1gh-28z1b--x1.png"
-                        }
+                        src={"/assets/media/postals-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2831,9 +2769,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 254px, 305px"}
-                        src={
-                          "/assets/media/postals-foreground.16q66f9-91odq.png"
-                        }
+                        src={"/assets/media/postals-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2891,9 +2827,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 216px, 260px"}
-                        src={
-                          "/assets/media/speed-limits-background.0rbws8jl4g_bw.png"
-                        }
+                        src={"/assets/media/speed-limits-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2918,9 +2852,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 88px, 105px"}
-                        src={
-                          "/assets/media/speed-limits-foreground.21sjpa3_tb8h9.png"
-                        }
+                        src={"/assets/media/speed-limits-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2980,9 +2912,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 185px, 222px"}
-                        src={
-                          "/assets/media/vehicle-features-background.14r4v2f0cdy42.png"
-                        }
+                        src={"/assets/media/vehicle-features-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3007,9 +2937,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 136px, 163px"}
-                        src={
-                          "/assets/media/vehicle-features-foreground.0owllbgcv38ih.png"
-                        }
+                        src={"/assets/media/vehicle-features-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3051,7 +2979,7 @@ export default function ScriptsHudPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/performance.37k0nwt4855uv.png"}
+                    src={"/assets/media/hud-resource-monitor.png"}
                     unoptimized
                   />
                 </div>
@@ -3109,9 +3037,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 206px, 247px"}
-                        src={
-                          "/assets/media/stress-background.3vn6lpjy5ax63.png"
-                        }
+                        src={"/assets/media/stress-background.png"}
                         unoptimized
                       />
                     </div>
@@ -3136,9 +3062,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 116px, 139px"}
-                        src={
-                          "/assets/media/stress-foreground.2skyg641hehml.png"
-                        }
+                        src={"/assets/media/stress-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -3206,9 +3130,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 257px, 309px"}
-                        src={
-                          "/assets/media/support-background.0pa5m-7rh_vmt.png"
-                        }
+                        src={"/assets/media/support-background-hud.png"}
                         unoptimized
                       />
                     </div>
@@ -3233,9 +3155,7 @@ export default function ScriptsHudPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 217px, 260px"}
-                        src={
-                          "/assets/media/support-foreground.44xfxyf7wrd8a.png"
-                        }
+                        src={"/assets/media/support-foreground-hud.png"}
                         unoptimized
                       />
                     </div>
@@ -3374,7 +3294,7 @@ export default function ScriptsHudPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/hud-banner.145dto1ui_3wv.png"}
+                  src={"/assets/media/hud-banner.png"}
                   fill
                   unoptimized
                 />
@@ -3388,7 +3308,7 @@ export default function ScriptsHudPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/hud-banner.145dto1ui_3wv.png"}
+                  src={"/assets/media/hud-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3508,7 +3428,7 @@ export default function ScriptsHudPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3650,7 +3570,7 @@ export default function ScriptsHudPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3800,9 +3720,7 @@ export default function ScriptsHudPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3973,7 +3891,7 @@ export default function ScriptsHudPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

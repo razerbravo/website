@@ -324,8 +324,8 @@ export default function HomePage() {
                         {
                           backgroundColor: "rgb(204 70 4)",
                           WebkitMask:
-                            "url(/assets/media/comet6-body-mask.3c-qpq2w9844x.png) center / contain no-repeat",
-                          mask: "url(/assets/media/comet6-body-mask.3c-qpq2w9844x.png) center / contain no-repeat",
+                            "url(/assets/media/comet6-body-mask.png) center / contain no-repeat",
+                          mask: "url(/assets/media/comet6-body-mask.png) center / contain no-repeat",
                         } as CSSProperties
                       }
                     />
@@ -352,9 +352,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-shadows.2gvhcgokxbxws.png"
-                        }
+                        src={"/assets/media/comet6-body-shadows.png"}
                         fill
                         unoptimized
                       />
@@ -388,9 +386,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-clearcoat.0eg_-zhwrz6if.png"
-                        }
+                        src={"/assets/media/comet6-body-clearcoat.png"}
                         fill
                         unoptimized
                       />
@@ -424,9 +420,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-clearcoat.0eg_-zhwrz6if.png"
-                        }
+                        src={"/assets/media/comet6-body-clearcoat.png"}
                         fill
                         unoptimized
                       />
@@ -460,9 +454,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-highlights.396a7dvfa44yg.png"
-                        }
+                        src={"/assets/media/comet6-body-highlights.png"}
                         fill
                         unoptimized
                       />
@@ -496,9 +488,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-highlights.396a7dvfa44yg.png"
-                        }
+                        src={"/assets/media/comet6-body-highlights.png"}
                         fill
                         unoptimized
                       />
@@ -532,9 +522,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-body-highlights.396a7dvfa44yg.png"
-                        }
+                        src={"/assets/media/comet6-body-highlights.png"}
                         fill
                         unoptimized
                       />
@@ -563,9 +551,7 @@ export default function HomePage() {
                           } as CSSProperties
                         }
                         sizes={"(min-width: 1280px) 1520px, 0px"}
-                        src={
-                          "/assets/media/comet6-details-enhanced-ps.26oe5j32hqu7_.png"
-                        }
+                        src={"/assets/media/comet6-details-enhanced-ps.png"}
                         fill
                         unoptimized
                       />
@@ -827,9 +813,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={
-                          "/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"
-                        }
+                        src={"/assets/media/mechanic-banner.png"}
                         unoptimized
                       />
                     </div>
@@ -986,9 +970,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={
-                          "/assets/media/dealerships-banner.16worjaga-6iy.png"
-                        }
+                        src={"/assets/media/dealerships-banner.png"}
                         unoptimized
                       />
                     </div>
@@ -1145,7 +1127,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                        src={"/assets/media/advanced-garages-banner.png"}
                         unoptimized
                       />
                     </div>
@@ -1426,7 +1408,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                        src={"/assets/media/vehicle-keys.webp"}
                         unoptimized
                       />
                     </div>
@@ -1583,9 +1565,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={
-                          "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                        }
+                        src={"/assets/media/used-vehicles-banner.png"}
                         unoptimized
                       />
                     </div>
@@ -1742,9 +1722,7 @@ export default function HomePage() {
                         sizes={
                           "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                         }
-                        src={
-                          "/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"
-                        }
+                        src={"/assets/media/vehicle-studio-banner.png"}
                         unoptimized
                       />
                     </div>
@@ -2212,7 +2190,7 @@ export default function HomePage() {
                   } as CSSProperties
                 }
                 sizes={"(min-width: 1536px) 1500px, 100vw"}
-                src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+                src={"/assets/media/support-fruit-banner.webp"}
                 fill
                 unoptimized
               />
@@ -5428,7 +5406,7 @@ export default function HomePage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/ocrp-white.1y2_4m6f5xkw6.png"}
+                src={"/assets/media/ocrp-white.png"}
                 unoptimized
               />
               <Image
@@ -5442,7 +5420,7 @@ export default function HomePage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/qbcore-white.148v-t2qki0rw.png"}
+                src={"/assets/media/qbcore-white.png"}
                 unoptimized
               />
               <Image
@@ -5456,7 +5434,7 @@ export default function HomePage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 100px, 75px"}
-                src={"/assets/media/wasabi-white.2l9wbaxa5jqeb.png"}
+                src={"/assets/media/wasabi-white.png"}
                 unoptimized
               />
               <Image
@@ -5470,7 +5448,7 @@ export default function HomePage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 75px, 50px"}
-                src={"/assets/media/lb-white.2likxuqo7gkjm.png"}
+                src={"/assets/media/lb-white.png"}
                 unoptimized
               />
             </div>

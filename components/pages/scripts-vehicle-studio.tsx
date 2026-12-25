@@ -309,9 +309,7 @@ export default function ScriptsVehicleStudioPage() {
                       className={"ZM7bOG_image"}
                       style={{ color: "transparent" } as CSSProperties}
                       sizes={"(max-width: 767px) calc(100vw - 44px), 1px"}
-                      src={
-                        "/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"
-                      }
+                      src={"/assets/media/vehicle-studio-banner.png"}
                       unoptimized
                     />
                   </picture>
@@ -339,9 +337,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={
-                            "/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"
-                          }
+                          src={"/assets/media/vehicle-studio-banner.png"}
                           unoptimized
                         />
                       </picture>
@@ -364,7 +360,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-1.00hqrj9ee1sq9.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-01.png"}
                           unoptimized
                         />
                       </picture>
@@ -387,7 +383,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-2.39n23tdvmedeo.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-02.png"}
                           unoptimized
                         />
                       </picture>
@@ -410,7 +406,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-3.41wsjixim0twl.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-03.png"}
                           unoptimized
                         />
                       </picture>
@@ -433,7 +429,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-4.3lap06j76vmzh.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-04.png"}
                           unoptimized
                         />
                       </picture>
@@ -456,7 +452,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-5.39u_--99a4km4.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-05.png"}
                           unoptimized
                         />
                       </picture>
@@ -479,7 +475,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-6.3l8s4u3u1ue76.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-06.png"}
                           unoptimized
                         />
                       </picture>
@@ -502,7 +498,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-7.2iat6ofaax9l4.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-07.png"}
                           unoptimized
                         />
                       </picture>
@@ -525,7 +521,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-8.40w2g4xbnz-ne.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-08.png"}
                           unoptimized
                         />
                       </picture>
@@ -548,7 +544,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-9.0cdxegnvoyjld.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-09.png"}
                           unoptimized
                         />
                       </picture>
@@ -571,7 +567,7 @@ export default function ScriptsVehicleStudioPage() {
                           className={"ZM7bOG_thumbnailImage"}
                           style={{ color: "transparent" } as CSSProperties}
                           sizes={"84px"}
-                          src={"/assets/media/vs-10.3-ay0m3rgdirv.png"}
+                          src={"/assets/media/vehicle-studio-vehicle-10.png"}
                           unoptimized
                         />
                       </picture>
@@ -793,7 +789,7 @@ export default function ScriptsVehicleStudioPage() {
                         height={2586}
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
-                        src={"/assets/media/hero-gallery.2600n2r-5tl1p.webp"}
+                        src={"/assets/media/hero-gallery.webp"}
                         unoptimized
                       />
                     </picture>
@@ -813,7 +809,7 @@ export default function ScriptsVehicleStudioPage() {
                     height={145}
                     decoding={"async"}
                     style={{ color: "transparent" } as CSSProperties}
-                    src={"/assets/media/hero-arrow.2keqseu1atd7_.png"}
+                    src={"/assets/media/hero-arrow.png"}
                     unoptimized
                   />
                 </picture>
@@ -835,7 +831,7 @@ export default function ScriptsVehicleStudioPage() {
                           height={1200}
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
-                          src={"/assets/media/hero-car.3cbncbcy25os2.png"}
+                          src={"/assets/media/hero-car.png"}
                           unoptimized
                         />
                       </picture>
@@ -862,7 +858,7 @@ export default function ScriptsVehicleStudioPage() {
                           height={1200}
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
-                          src={"/assets/media/hero-car.3cbncbcy25os2.png"}
+                          src={"/assets/media/hero-car.png"}
                           unoptimized
                         />
                       </picture>
@@ -889,7 +885,7 @@ export default function ScriptsVehicleStudioPage() {
                           height={1200}
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
-                          src={"/assets/media/hero-car.3cbncbcy25os2.png"}
+                          src={"/assets/media/hero-car.png"}
                           unoptimized
                         />
                       </picture>
@@ -916,7 +912,7 @@ export default function ScriptsVehicleStudioPage() {
                           height={1200}
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
-                          src={"/assets/media/hero-car.3cbncbcy25os2.png"}
+                          src={"/assets/media/hero-car.png"}
                           unoptimized
                         />
                       </picture>
@@ -943,7 +939,7 @@ export default function ScriptsVehicleStudioPage() {
                           height={1200}
                           decoding={"async"}
                           style={{ color: "transparent" } as CSSProperties}
-                          src={"/assets/media/hero-car.3cbncbcy25os2.png"}
+                          src={"/assets/media/hero-car.png"}
                           unoptimized
                         />
                       </picture>
@@ -1721,7 +1717,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-1.00hqrj9ee1sq9.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-01.png"}
                     unoptimized
                   />
                 </picture>
@@ -1770,7 +1766,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-2.39n23tdvmedeo.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-02.png"}
                     unoptimized
                   />
                 </picture>
@@ -1819,7 +1815,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-3.41wsjixim0twl.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-03.png"}
                     unoptimized
                   />
                 </picture>
@@ -1868,7 +1864,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-4.3lap06j76vmzh.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-04.png"}
                     unoptimized
                   />
                 </picture>
@@ -1917,7 +1913,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-5.39u_--99a4km4.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-05.png"}
                     unoptimized
                   />
                 </picture>
@@ -1966,7 +1962,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-6.3l8s4u3u1ue76.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-06.png"}
                     unoptimized
                   />
                 </picture>
@@ -2015,7 +2011,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-7.2iat6ofaax9l4.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-07.png"}
                     unoptimized
                   />
                 </picture>
@@ -2064,7 +2060,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-8.40w2g4xbnz-ne.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-08.png"}
                     unoptimized
                   />
                 </picture>
@@ -2113,7 +2109,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-9.0cdxegnvoyjld.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-09.png"}
                     unoptimized
                   />
                 </picture>
@@ -2162,7 +2158,7 @@ export default function ScriptsVehicleStudioPage() {
                     sizes={
                       "(min-width: 1300px) 520px, (min-width: 601px) 40vw, calc(100vw - 44px)"
                     }
-                    src={"/assets/media/vs-10.3-ay0m3rgdirv.png"}
+                    src={"/assets/media/vehicle-studio-vehicle-10.png"}
                     unoptimized
                   />
                 </picture>
@@ -2233,9 +2229,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 297px, 356px"}
-                        src={
-                          "/assets/media/bulk-capture-background.2jl5z66_qns6e.png"
-                        }
+                        src={"/assets/media/bulk-capture-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2260,9 +2254,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 205px, 246px"}
-                        src={
-                          "/assets/media/bulk-capture-foreground.0622wgx9cgffg.png"
-                        }
+                        src={"/assets/media/bulk-capture-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2319,9 +2311,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/transparent-cutouts-background.33jkruvpvmxmt.png"
-                        }
+                        src={"/assets/media/transparent-cutouts-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2346,9 +2336,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 245px, 294px"}
-                        src={
-                          "/assets/media/transparent-cutouts-foreground.0atf_bnwoiai1.png"
-                        }
+                        src={"/assets/media/transparent-cutouts-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2403,9 +2391,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
-                        src={
-                          "/assets/media/studio-setup-background.2k1nyg507l1d-.png"
-                        }
+                        src={"/assets/media/studio-setup-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2430,9 +2416,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 259px, 311px"}
-                        src={
-                          "/assets/media/studio-setup-foreground.15e_5f4g6al4k.png"
-                        }
+                        src={"/assets/media/studio-setup-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2488,7 +2472,7 @@ export default function ScriptsVehicleStudioPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 300px, 360px"}
                         src={
-                          "/assets/media/presets-background.3m2ndxmv-pehn.png"
+                          "/assets/media/vehicle-studio-presets-background.png"
                         }
                         unoptimized
                       />
@@ -2515,7 +2499,7 @@ export default function ScriptsVehicleStudioPage() {
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 136px, 164px"}
                         src={
-                          "/assets/media/presets-foreground.3dvs8zi3rnca8.png"
+                          "/assets/media/vehicle-studio-presets-foreground.png"
                         }
                         unoptimized
                       />
@@ -2571,9 +2555,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 235px, 282px"}
-                        src={
-                          "/assets/media/image-editor-background.3gbvrn12hqh2m.png"
-                        }
+                        src={"/assets/media/image-editor-background.png"}
                         unoptimized
                       />
                     </div>
@@ -2598,9 +2580,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 107px, 128px"}
-                        src={
-                          "/assets/media/image-editor-foreground.37sjddrgd8zfb.png"
-                        }
+                        src={"/assets/media/image-editor-foreground.png"}
                         unoptimized
                       />
                     </div>
@@ -2642,7 +2622,7 @@ export default function ScriptsVehicleStudioPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/image-library.1i7fh4k7zt5dr.png"}
+                    src={"/assets/media/image-library.png"}
                     unoptimized
                   />
                 </div>
@@ -2684,7 +2664,7 @@ export default function ScriptsVehicleStudioPage() {
                     className={"oG212q_composite"}
                     style={{ color: "transparent" } as CSSProperties}
                     sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/storage.1_k7wgwzpfg7w.png"}
+                    src={"/assets/media/storage.png"}
                     unoptimized
                   />
                 </div>
@@ -2739,9 +2719,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 237px, 284px"}
-                        src={
-                          "/assets/media/support-background.2da8udtxpmdbc.png"
-                        }
+                        src={"/assets/media/support-background-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -2766,9 +2744,7 @@ export default function ScriptsVehicleStudioPage() {
                         decoding={"async"}
                         style={{ color: "transparent" } as CSSProperties}
                         sizes={"(max-width: 767px) 205px, 246px"}
-                        src={
-                          "/assets/media/support-foreground.297j5whtpiksu.png"
-                        }
+                        src={"/assets/media/support-foreground-shared.png"}
                         unoptimized
                       />
                     </div>
@@ -2869,7 +2845,7 @@ export default function ScriptsVehicleStudioPage() {
                     } as CSSProperties
                   }
                   sizes={"320px"}
-                  src={"/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"}
+                  src={"/assets/media/vehicle-studio-banner.png"}
                   fill
                   unoptimized
                 />
@@ -2883,7 +2859,7 @@ export default function ScriptsVehicleStudioPage() {
                   decoding={"async"}
                   style={{ color: "transparent" } as CSSProperties}
                   sizes={"(max-width: 767px) 160px, 200px"}
-                  src={"/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"}
+                  src={"/assets/media/vehicle-studio-banner.png"}
                   unoptimized
                 />
               </div>
@@ -3003,7 +2979,7 @@ export default function ScriptsVehicleStudioPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                      src={"/assets/media/mechanic-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_35uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3155,7 +3131,7 @@ export default function ScriptsVehicleStudioPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                      src={"/assets/media/dealerships-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_55uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3306,9 +3282,7 @@ export default function ScriptsVehicleStudioPage() {
                       sizes={
                         "(max-width: 767px) 78vw, (max-width: 1200px) 32vw, 400px"
                       }
-                      src={
-                        "/assets/media/used-vehicles-banner.0erkc0uxmciej.png"
-                      }
+                      src={"/assets/media/used-vehicles-banner.png"}
                       unoptimized
                     />
                     <h3 id={"_R_75uinpfivftb_"} className={"I5dZBG_name"}>
@@ -3479,7 +3453,7 @@ export default function ScriptsVehicleStudioPage() {
                 } as CSSProperties
               }
               sizes={"(min-width: 1536px) 1500px, 100vw"}
-              src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+              src={"/assets/media/support-fruit-banner.webp"}
               fill
               unoptimized
             />

@@ -71,7 +71,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/vehicle-keys.3g8p5qy_aggq7.webp"}
+                  src={"/assets/media/vehicle-keys.webp"}
                   unoptimized
                 />
               </div>
@@ -223,7 +223,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/jg-mechanic-banner.0oxl2lrv_8ws_.png"}
+                  src={"/assets/media/mechanic-banner.png"}
                   unoptimized
                 />
               </div>
@@ -375,7 +375,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/dealerships-banner.16worjaga-6iy.png"}
+                  src={"/assets/media/dealerships-banner.png"}
                   unoptimized
                 />
               </div>
@@ -527,7 +527,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/ag-v4-banner.18-1qagmt1n9d.png"}
+                  src={"/assets/media/advanced-garages-banner.png"}
                   unoptimized
                 />
               </div>
@@ -679,7 +679,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/used-vehicles-banner.0erkc0uxmciej.png"}
+                  src={"/assets/media/used-vehicles-banner.png"}
                   unoptimized
                 />
               </div>
@@ -831,7 +831,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/hud-banner.145dto1ui_3wv.png"}
+                  src={"/assets/media/hud-banner.png"}
                   unoptimized
                 />
               </div>
@@ -1025,7 +1025,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/handling-banner.32up-ohnump3u.png"}
+                  src={"/assets/media/handling-banner.png"}
                   unoptimized
                 />
               </div>
@@ -1219,7 +1219,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/vehicle-studio-banner.25xp07h2h4ntv.png"}
+                  src={"/assets/media/vehicle-studio-banner.png"}
                   unoptimized
                 />
               </div>
@@ -1413,7 +1413,7 @@ export default function ScriptsPage() {
                   sizes={
                     "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   }
-                  src={"/assets/media/vehicle-mileage-banner.2kcat1njjqswa.png"}
+                  src={"/assets/media/vehicle-mileage-banner.png"}
                   unoptimized
                 />
               </div>
@@ -1717,7 +1717,7 @@ export default function ScriptsPage() {
                     } as CSSProperties
                   }
                   sizes={"(min-width: 1536px) 1500px, 100vw"}
-                  src={"/assets/media/support-fruit-banner.334r191cuo_tn.webp"}
+                  src={"/assets/media/support-fruit-banner.webp"}
                   fill
                   unoptimized
                 />
@@ -4863,7 +4863,7 @@ export default function ScriptsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/ocrp-white.1y2_4m6f5xkw6.png"}
+                src={"/assets/media/ocrp-white.png"}
                 unoptimized
               />
               <Image
@@ -4877,7 +4877,7 @@ export default function ScriptsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 200px, 150px"}
-                src={"/assets/media/qbcore-white.148v-t2qki0rw.png"}
+                src={"/assets/media/qbcore-white.png"}
                 unoptimized
               />
               <Image
@@ -4891,7 +4891,7 @@ export default function ScriptsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 100px, 75px"}
-                src={"/assets/media/wasabi-white.2l9wbaxa5jqeb.png"}
+                src={"/assets/media/wasabi-white.png"}
                 unoptimized
               />
               <Image
@@ -4905,7 +4905,7 @@ export default function ScriptsPage() {
                 }
                 style={{ color: "transparent" } as CSSProperties}
                 sizes={"(min-width: 1024px) 75px, 50px"}
-                src={"/assets/media/lb-white.2likxuqo7gkjm.png"}
+                src={"/assets/media/lb-white.png"}
                 unoptimized
               />
             </div>
