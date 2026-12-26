@@ -1,3 +1,4 @@
+import GiftCardPreview from "@/components/ui/gift-card-preview";
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -88,9 +89,7 @@ export default function GiftCardsGiftCard50Page() {
                       }
                       data-variant={"filled"}
                       data-size={"lg"}
-                      data-loading={"true"}
                       type={"button"}
-                      disabled
                     >
                       <span
                         style={
@@ -122,7 +121,6 @@ export default function GiftCardsGiftCard50Page() {
                       <span className={"m_80f1301b mantine-Button-inner"}>
                         <span
                           className={"m_811560b9 mantine-Button-label"}
-                          data-loading={"true"}
                         >
                           <div className={"flex items-center gap-2"}>
                             <svg
@@ -162,80 +160,12 @@ export default function GiftCardsGiftCard50Page() {
           <div
             className={"_7TyB5q_reveal _36y1ma_artworkWindow"}
             data-media-reveal={"true"}
-            data-media-ready={"waiting"}
+            data-media-ready={"ready"}
             data-product-hero-artwork-window={"true"}
           >
             <div className={"JSqMSG_artwork"} data-gift-card-artwork={"true"}>
               <div className={"JSqMSG_glow"} aria-hidden={"true"} />
-              <div
-                className={"ikgWWW_visual"}
-                role={"img"}
-                aria-label={
-                  "Illustration of a £50 JG Scripts digital gift card"
-                }
-                data-gift-card-visual={"true"}
-              >
-                <div className={"ikgWWW_card"} aria-hidden={"true"}>
-                  <div className={"ikgWWW_back"} />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "1" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "2" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "3" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "4" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "5" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "6" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "7" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "8" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "9" } as CSSProperties}
-                  />
-                  <div
-                    className={"ikgWWW_edge"}
-                    style={{ "--gift-edge-layer": "10" } as CSSProperties}
-                  />
-                  <div className={"ikgWWW_face"}>
-                    <Image
-                      alt={""}
-                      fetchPriority={"high"}
-                      loading={"eager"}
-                      width={1920}
-                      height={1080}
-                      decoding={"async"}
-                      style={{ color: "transparent" } as CSSProperties}
-                      sizes={
-                        "(max-width: 767px) calc(100vw - 44px), (min-width: 1320px) 900px, 70vw"
-                      }
-                      src={"/assets/media/gift-card-50-banner.png"}
-                      unoptimized
-                    />
-                  </div>
-                </div>
-                <canvas className={"ikgWWW_surface"} aria-hidden={"true"} />
-              </div>
+              <GiftCardPreview amount={50} />
             </div>
           </div>
           <a
@@ -266,7 +196,6 @@ export default function GiftCardsGiftCard50Page() {
         <div
           className={"_5qiFva_bar"}
           aria-hidden={"true"}
-          inert
           data-product-sticky-purchase={"true"}
         >
           <div
@@ -366,9 +295,7 @@ export default function GiftCardsGiftCard50Page() {
                         }
                         data-variant={"filled"}
                         data-size={"sm"}
-                        data-loading={"true"}
                         type={"button"}
-                        disabled
                       >
                         <span
                           style={
@@ -402,7 +329,6 @@ export default function GiftCardsGiftCard50Page() {
                         <span className={"m_80f1301b mantine-Button-inner"}>
                           <span
                             className={"m_811560b9 mantine-Button-label"}
-                            data-loading={"true"}
                           >
                             <div className={"flex items-center gap-2"}>
                               <svg
@@ -546,7 +472,7 @@ export default function GiftCardsGiftCard50Page() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"_0E2t1a_scene"}
@@ -680,7 +606,7 @@ export default function GiftCardsGiftCard50Page() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"_0E2t1a_scene"}
@@ -825,7 +751,7 @@ export default function GiftCardsGiftCard50Page() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"_0E2t1a_scene"}
@@ -916,20 +842,7 @@ export default function GiftCardsGiftCard50Page() {
                     aria-label={"£10 Gift Card"}
                     href={"/gift-cards/gift-card-10"}
                   >
-                    <Image
-                      alt={""}
-                      loading={"lazy"}
-                      width={1920}
-                      height={1080}
-                      decoding={"async"}
-                      className={"LDY6oa_banner"}
-                      style={{ color: "transparent" } as CSSProperties}
-                      sizes={
-                        "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
-                      }
-                      src={"/assets/media/gift-card-10-banner.png"}
-                      unoptimized
-                    />
+                    <GiftCardPreview amount={10} compact />
                     <h3
                       id={"recommendations-title-7753673"}
                       className={"LDY6oa_name"}
@@ -1001,9 +914,7 @@ export default function GiftCardsGiftCard50Page() {
                           }
                           data-variant={"filled"}
                           data-size={"md"}
-                          data-loading={"true"}
                           type={"button"}
-                          disabled
                         >
                           <span
                             style={
@@ -1037,7 +948,6 @@ export default function GiftCardsGiftCard50Page() {
                           <span className={"m_80f1301b mantine-Button-inner"}>
                             <span
                               className={"m_811560b9 mantine-Button-label"}
-                              data-loading={"true"}
                             >
                               <div className={"flex items-center gap-2"}>
                                 <svg
@@ -1087,20 +997,7 @@ export default function GiftCardsGiftCard50Page() {
                     aria-label={"£25 Gift Card"}
                     href={"/gift-cards/gift-card-25"}
                   >
-                    <Image
-                      alt={""}
-                      loading={"lazy"}
-                      width={1920}
-                      height={1080}
-                      decoding={"async"}
-                      className={"LDY6oa_banner"}
-                      style={{ color: "transparent" } as CSSProperties}
-                      sizes={
-                        "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
-                      }
-                      src={"/assets/media/gift-card-25-banner.png"}
-                      unoptimized
-                    />
+                    <GiftCardPreview amount={25} compact />
                     <h3
                       id={"recommendations-title-6472870"}
                       className={"LDY6oa_name"}
@@ -1172,9 +1069,7 @@ export default function GiftCardsGiftCard50Page() {
                           }
                           data-variant={"filled"}
                           data-size={"md"}
-                          data-loading={"true"}
                           type={"button"}
-                          disabled
                         >
                           <span
                             style={
@@ -1208,7 +1103,6 @@ export default function GiftCardsGiftCard50Page() {
                           <span className={"m_80f1301b mantine-Button-inner"}>
                             <span
                               className={"m_811560b9 mantine-Button-label"}
-                              data-loading={"true"}
                             >
                               <div className={"flex items-center gap-2"}>
                                 <svg
@@ -1258,20 +1152,7 @@ export default function GiftCardsGiftCard50Page() {
                     aria-label={"£100 Gift Card"}
                     href={"/gift-cards/gift-card-100"}
                   >
-                    <Image
-                      alt={""}
-                      loading={"lazy"}
-                      width={1920}
-                      height={1080}
-                      decoding={"async"}
-                      className={"LDY6oa_banner"}
-                      style={{ color: "transparent" } as CSSProperties}
-                      sizes={
-                        "(max-width: 767px) 75vw, (max-width: 1320px) 31vw, 400px"
-                      }
-                      src={"/assets/media/gift-card-100-banner.png"}
-                      unoptimized
-                    />
+                    <GiftCardPreview amount={100} compact />
                     <h3
                       id={"recommendations-title-6523712"}
                       className={"LDY6oa_name"}
@@ -1343,9 +1224,7 @@ export default function GiftCardsGiftCard50Page() {
                           }
                           data-variant={"filled"}
                           data-size={"md"}
-                          data-loading={"true"}
                           type={"button"}
-                          disabled
                         >
                           <span
                             style={
@@ -1379,7 +1258,6 @@ export default function GiftCardsGiftCard50Page() {
                           <span className={"m_80f1301b mantine-Button-inner"}>
                             <span
                               className={"m_811560b9 mantine-Button-label"}
-                              data-loading={"true"}
                             >
                               <div className={"flex items-center gap-2"}>
                                 <svg
@@ -1493,9 +1371,7 @@ export default function GiftCardsGiftCard50Page() {
                   }
                   data-variant={"filled"}
                   data-size={"lg"}
-                  data-loading={"true"}
                   type={"button"}
-                  disabled
                 >
                   <span
                     style={
@@ -1526,7 +1402,6 @@ export default function GiftCardsGiftCard50Page() {
                   <span className={"m_80f1301b mantine-Button-inner"}>
                     <span
                       className={"m_811560b9 mantine-Button-label"}
-                      data-loading={"true"}
                     >
                       <div className={"flex items-center gap-2"}>
                         <svg
@@ -1667,9 +1542,7 @@ export default function GiftCardsGiftCard50Page() {
                     }
                     data-variant={"white"}
                     data-size={"md"}
-                    data-disabled={"true"}
                     type={"submit"}
-                    disabled
                   >
                     <span className={"m_80f1301b mantine-Button-inner"}>
                       <span className={"m_811560b9 mantine-Button-label"}>

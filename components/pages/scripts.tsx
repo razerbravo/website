@@ -1787,9 +1787,7 @@ export default function ScriptsPage() {
                         }
                         data-variant={"white"}
                         data-size={"md"}
-                        data-disabled={"true"}
                         type={"submit"}
-                        disabled
                       >
                         <span className={"m_80f1301b mantine-Button-inner"}>
                           <span className={"m_811560b9 mantine-Button-label"}>

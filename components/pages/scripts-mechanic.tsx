@@ -150,9 +150,7 @@ export default function ScriptsMechanicPage() {
                       }
                       data-variant={"filled"}
                       data-size={"lg"}
-                      data-loading={"true"}
                       type={"button"}
-                      disabled
                     >
                       <span
                         style={
@@ -184,7 +182,6 @@ export default function ScriptsMechanicPage() {
                       <span className={"m_80f1301b mantine-Button-inner"}>
                         <span
                           className={"m_811560b9 mantine-Button-label"}
-                          data-loading={"true"}
                         >
                           <div className={"flex items-center gap-2"}>
                             <svg
@@ -540,7 +537,7 @@ export default function ScriptsMechanicPage() {
           <div
             className={"_7TyB5q_reveal _36y1ma_artworkWindow"}
             data-media-reveal={"true"}
-            data-media-ready={"waiting"}
+            data-media-ready={"ready"}
             data-product-hero-artwork-window={"true"}
           >
             <div
@@ -710,7 +707,6 @@ export default function ScriptsMechanicPage() {
         <div
           className={"_5qiFva_bar"}
           aria-hidden={"true"}
-          inert
           data-product-sticky-purchase={"true"}
         >
           <div
@@ -810,9 +806,7 @@ export default function ScriptsMechanicPage() {
                         }
                         data-variant={"filled"}
                         data-size={"sm"}
-                        data-loading={"true"}
                         type={"button"}
-                        disabled
                       >
                         <span
                           style={
@@ -846,7 +840,6 @@ export default function ScriptsMechanicPage() {
                         <span className={"m_80f1301b mantine-Button-inner"}>
                           <span
                             className={"m_811560b9 mantine-Button-label"}
-                            data-loading={"true"}
                           >
                             <div className={"flex items-center gap-2"}>
                               <svg
@@ -1975,7 +1968,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2055,7 +2048,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2135,7 +2128,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2215,7 +2208,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2295,7 +2288,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2375,7 +2368,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2455,7 +2448,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2535,7 +2528,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2615,7 +2608,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2695,7 +2688,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2775,7 +2768,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2855,7 +2848,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2935,7 +2928,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -3015,7 +3008,7 @@ export default function ScriptsMechanicPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -3233,7 +3226,6 @@ export default function ScriptsMechanicPage() {
                   <button
                     type={"button"}
                     className={"I5dZBG_cardButton"}
-                    disabled
                     aria-label={"Add to cart: Mechanic"}
                   >
                     <span className={"I5dZBG_buttonLabel"}>
@@ -3441,7 +3433,6 @@ export default function ScriptsMechanicPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Dealerships v2"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3590,7 +3581,6 @@ export default function ScriptsMechanicPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Used Vehicles"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3739,7 +3729,6 @@ export default function ScriptsMechanicPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Advanced Garages v4"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3891,9 +3880,7 @@ export default function ScriptsMechanicPage() {
                     }
                     data-variant={"white"}
                     data-size={"md"}
-                    data-disabled={"true"}
                     type={"submit"}
-                    disabled
                   >
                     <span className={"m_80f1301b mantine-Button-inner"}>
                       <span className={"m_811560b9 mantine-Button-label"}>

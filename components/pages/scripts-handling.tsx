@@ -1,3 +1,4 @@
+import ResourceMonitor from "@/components/ui/resource-monitor";
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -190,9 +191,7 @@ export default function ScriptsHandlingPage() {
                       }
                       data-variant={"filled"}
                       data-size={"lg"}
-                      data-loading={"true"}
                       type={"button"}
-                      disabled
                     >
                       <span
                         style={
@@ -224,7 +223,6 @@ export default function ScriptsHandlingPage() {
                       <span className={"m_80f1301b mantine-Button-inner"}>
                         <span
                           className={"m_811560b9 mantine-Button-label"}
-                          data-loading={"true"}
                         >
                           <div className={"flex items-center gap-2"}>
                             <svg
@@ -534,7 +532,7 @@ export default function ScriptsHandlingPage() {
           <div
             className={"_7TyB5q_reveal _36y1ma_artworkWindow"}
             data-media-reveal={"true"}
-            data-media-ready={"waiting"}
+            data-media-ready={"ready"}
             data-product-hero-artwork-window={"true"}
           >
             <div
@@ -618,7 +616,6 @@ export default function ScriptsHandlingPage() {
         <div
           className={"_5qiFva_bar"}
           aria-hidden={"true"}
-          inert
           data-product-sticky-purchase={"true"}
         >
           <div
@@ -718,9 +715,7 @@ export default function ScriptsHandlingPage() {
                         }
                         data-variant={"filled"}
                         data-size={"sm"}
-                        data-loading={"true"}
                         type={"button"}
-                        disabled
                       >
                         <span
                           style={
@@ -754,7 +749,6 @@ export default function ScriptsHandlingPage() {
                         <span className={"m_80f1301b mantine-Button-inner"}>
                           <span
                             className={"m_811560b9 mantine-Button-label"}
-                            data-loading={"true"}
                           >
                             <div className={"flex items-center gap-2"}>
                               <svg
@@ -1799,7 +1793,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -1881,7 +1875,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -1961,7 +1955,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2041,7 +2035,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2081,7 +2075,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2161,7 +2155,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2241,7 +2235,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2321,7 +2315,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2401,26 +2395,13 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
                   style={{ aspectRatio: "1500 / 601" } as CSSProperties}
                 >
-                  <Image
-                    alt={
-                      "An illustrative FiveM Resource Monitor showing the jg-handling resource; sample timing is not a benchmark"
-                    }
-                    loading={"lazy"}
-                    width={1500}
-                    height={601}
-                    decoding={"async"}
-                    className={"oG212q_composite"}
-                    style={{ color: "transparent" } as CSSProperties}
-                    sizes={"(max-width: 767px) 300px, 360px"}
-                    src={"/assets/media/handling-resource-monitor.png"}
-                    unoptimized
-                  />
+                  <ResourceMonitor resource="Handling" />
                 </div>
               </div>
               <div className={"_36y1ma_featureCopy"}>
@@ -2441,7 +2422,7 @@ export default function ScriptsHandlingPage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -2659,7 +2640,6 @@ export default function ScriptsHandlingPage() {
                   <button
                     type={"button"}
                     className={"I5dZBG_cardButton"}
-                    disabled
                     aria-label={"Add to cart: Handling Pro"}
                   >
                     <span className={"I5dZBG_buttonLabel"}>
@@ -2852,7 +2832,6 @@ export default function ScriptsHandlingPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Mechanic"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3002,7 +2981,6 @@ export default function ScriptsHandlingPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Dealerships v2"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3151,7 +3129,6 @@ export default function ScriptsHandlingPage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Used Vehicles"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -3303,9 +3280,7 @@ export default function ScriptsHandlingPage() {
                     }
                     data-variant={"white"}
                     data-size={"md"}
-                    data-disabled={"true"}
                     type={"submit"}
-                    disabled
                   >
                     <span className={"m_80f1301b mantine-Button-inner"}>
                       <span className={"m_811560b9 mantine-Button-label"}>
