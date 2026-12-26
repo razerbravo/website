@@ -18,7 +18,7 @@ export type CartLine = {
 };
 
 export type CartCode = {
-  type: "giftcards" | "creator-codes" | "coupons";
+  type: "giftcards";
   code: string;
 };
 
@@ -33,8 +33,8 @@ type CartContextValue = {
   addItem: (id: string, details?: CartDetails) => void;
   removeItem: (id: string) => void;
   updateItem: (id: string, details: CartDetails) => void;
-  addCode: (type: CartCode["type"], code: string) => void;
-  removeCode: (type: CartCode["type"]) => void;
+  addCode: (code: string) => void;
+  removeCode: () => void;
   clearCart: () => void;
 };
 
@@ -75,17 +75,14 @@ function readStoredCart(): { items: CartLine[]; codes: CartCode[] } {
           if (!code || typeof code !== "object") return [];
           const candidate = code as Record<string, unknown>;
           if (
-            typeof candidate.type !== "string" ||
-            !["giftcards", "creator-codes", "coupons"].includes(
-              candidate.type,
-            ) ||
+            candidate.type !== "giftcards" ||
             typeof candidate.code !== "string"
           ) {
             return [];
           }
           return [
             {
-              type: candidate.type as CartCode["type"],
+              type: "giftcards",
               code: candidate.code,
             },
           ];
@@ -153,17 +150,14 @@ export function CartProvider({ children }: { children: ReactNode }) {
     );
   }, []);
 
-  const addCode = useCallback((type: CartCode["type"], code: string) => {
+  const addCode = useCallback((code: string) => {
     const normalized = code.trim();
     if (!normalized) return;
-    setCodes((current) => {
-      const withoutType = current.filter((line) => line.type !== type);
-      return [...withoutType, { type, code: normalized }];
-    });
+    setCodes([{ type: "giftcards", code: normalized }]);
   }, []);
 
-  const removeCode = useCallback((type: CartCode["type"]) => {
-    setCodes((current) => current.filter((line) => line.type !== type));
+  const removeCode = useCallback(() => {
+    setCodes([]);
   }, []);
 
   const clearCart = useCallback(() => {

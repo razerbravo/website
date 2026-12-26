@@ -150,3 +150,12 @@ html.jg-floating-scrollbars,html.jg-floating-scrollbars *{scrollbar-width:none}h
 .wRexPG_giftButton{display:inline-flex;align-items:center;gap:6px;line-height:1}
 .wRexPG_removeButton{display:grid;place-items:center;width:28px;height:28px;border:0;border-radius:50%}
 .wRexPG_withImage .wRexPG_actions{grid-row:2}
+.qLNjnq_backdrop{-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);background:#00000029}
+.qLNjnq_modal{position:relative;width:min(560px,100%);max-height:calc(100dvh - 10dvh);overflow-y:auto;color:#eee}
+.qLNjnq_giftCardModal{width:min(440px,100%)}
+.qLNjnq_modal .fYZovG_header{display:flex;align-items:center;justify-content:space-between}
+.qLNjnq_modal .fYZovG_title{margin:0}
+.qLNjnq_modal .fYZovG_close{display:grid;place-items:center;padding:0;cursor:pointer}
+.qLNjnq_modal .qAWlQq_label{display:block}
+.qLNjnq_modal .qAWlQq_error{margin:0}
+@media(max-width:480px){.qLNjnq_modal{max-height:calc(100dvh - 40px)}}
