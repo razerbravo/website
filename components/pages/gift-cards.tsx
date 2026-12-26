@@ -1,4 +1,3 @@
-import GiftCardPreview from "@/components/ui/gift-card-preview";
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -50,7 +49,20 @@ export default function GiftCardsPage() {
                 className={"m_599a2148 mantine-Card-section"}
                 data-first-section={"true"}
               >
-                <GiftCardPreview amount={10} compact />
+                <Image
+                  alt={"£10 Gift Card"}
+                  loading={"lazy"}
+                  width={1920}
+                  height={1080}
+                  decoding={"async"}
+                  className={"w-full aspect-video object-cover"}
+                  style={{ color: "transparent" } as CSSProperties}
+                  sizes={
+                    "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  }
+                  src={"/assets/media/gift-card-10-banner.png"}
+                  unoptimized
+                />
               </div>
               <div className={"flex flex-col mt-5 gap-3 flex-1"}>
                 <p
@@ -125,7 +137,20 @@ export default function GiftCardsPage() {
                 className={"m_599a2148 mantine-Card-section"}
                 data-first-section={"true"}
               >
-                <GiftCardPreview amount={25} compact />
+                <Image
+                  alt={"£25 Gift Card"}
+                  loading={"lazy"}
+                  width={1920}
+                  height={1080}
+                  decoding={"async"}
+                  className={"w-full aspect-video object-cover"}
+                  style={{ color: "transparent" } as CSSProperties}
+                  sizes={
+                    "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  }
+                  src={"/assets/media/gift-card-25-banner.png"}
+                  unoptimized
+                />
               </div>
               <div className={"flex flex-col mt-5 gap-3 flex-1"}>
                 <p
@@ -200,7 +225,20 @@ export default function GiftCardsPage() {
                 className={"m_599a2148 mantine-Card-section"}
                 data-first-section={"true"}
               >
-                <GiftCardPreview amount={50} compact />
+                <Image
+                  alt={"£50 Gift Card"}
+                  loading={"lazy"}
+                  width={1920}
+                  height={1080}
+                  decoding={"async"}
+                  className={"w-full aspect-video object-cover"}
+                  style={{ color: "transparent" } as CSSProperties}
+                  sizes={
+                    "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  }
+                  src={"/assets/media/gift-card-50-banner.png"}
+                  unoptimized
+                />
               </div>
               <div className={"flex flex-col mt-5 gap-3 flex-1"}>
                 <p
@@ -275,7 +313,20 @@ export default function GiftCardsPage() {
                 className={"m_599a2148 mantine-Card-section"}
                 data-first-section={"true"}
               >
-                <GiftCardPreview amount={100} compact />
+                <Image
+                  alt={"£100 Gift Card"}
+                  loading={"lazy"}
+                  width={1920}
+                  height={1080}
+                  decoding={"async"}
+                  className={"w-full aspect-video object-cover"}
+                  style={{ color: "transparent" } as CSSProperties}
+                  sizes={
+                    "(min-width: 1536px) 500px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  }
+                  src={"/assets/media/gift-card-100-banner.png"}
+                  unoptimized
+                />
               </div>
               <div className={"flex flex-col mt-5 gap-3 flex-1"}>
                 <p
