@@ -147,3 +147,6 @@ html.jg-floating-scrollbars,html.jg-floating-scrollbars *{scrollbar-width:none}h
 .sg-cart-dropdown{position:fixed;z-index:450}
 .sg-cart-sheet-overlay{position:fixed;inset:0;z-index:450;background:#00000080;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .sg-cart-sheet{position:fixed;inset:auto 0 0;z-index:451;width:100%}
+.wRexPG_giftButton{display:inline-flex;align-items:center;gap:6px;line-height:1}
+.wRexPG_removeButton{display:grid;place-items:center;width:28px;height:28px;border:0;border-radius:50%}
+.wRexPG_withImage .wRexPG_actions{grid-row:2}
