@@ -508,12 +508,15 @@ export default function SiteHeader() {
                 </button>
               </div>
               <span className={"lejRnq_anchor"}>
-                <Link
-                  href="/cart"
-                  aria-label={`Shopping cart with ${count} ${count === 1 ? "item" : "items"}`}
-                  data-cart-placement={"header"}
-                  data-store-header-control={"true"}
-                  className={"lejRnq_trigger"}
+                <button
+                  type="button"
+                  aria-label="Shopping cart"
+                  aria-haspopup="dialog"
+                  aria-expanded="false"
+                  data-cart-trigger="true"
+                  data-cart-placement="header"
+                  data-store-header-control="true"
+                  className="lejRnq_trigger"
                 >
                   <svg
                     xmlns={"http://www.w3.org/2000/svg"}
@@ -541,7 +544,7 @@ export default function SiteHeader() {
                       {count}
                     </span>
                   )}
-                </Link>
+                </button>
               </span>
             </div>
           </div>

@@ -2,152 +2,587 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
-import { useCart } from "@/components/cart-provider";
-import { formatPrice, getCatalogItem } from "@/lib/catalog";
+import { useState, type CSSProperties, type FormEvent } from "react";
+import {
+  useCart,
+  type CartCode,
+  type CartLine,
+} from "@/components/cart-provider";
+import { formatPrice, getCatalogItem, type CatalogItem } from "@/lib/catalog";
 
-export default function CartPage() {
-  const { items, total, isReady, updateQuantity, removeItem, clearCart } =
-    useCart();
-  const [message, setMessage] = useState("");
+function CloseIcon({ size = 14 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      aria-hidden="true"
+    >
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+    </svg>
+  );
+}
+
+function GiftIcon({ size = 17 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M20 12v9H4v-9" />
+      <path d="M2 7h20v5H2z" />
+      <path d="M12 7v14" />
+      <path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7z" />
+      <path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z" />
+    </svg>
+  );
+}
+
+function TagIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M20.6 13.6 11 3H4v7l9.6 10.6a2 2 0 0 0 2.8 0l4.2-4.2a2 2 0 0 0 0-2.8z" />
+      <path d="M7.5 7.5h.01" />
+    </svg>
+  );
+}
+
+function ArrowIcon() {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M5 12h14" />
+      <path d="m13 6 6 6-6 6" />
+    </svg>
+  );
+}
+
+function priceLabel(product: CatalogItem) {
+  return product.price === 0 ? "Free" : formatPrice(product.price);
+}
+
+function CartItemCard({ line }: { line: CartLine }) {
+  const { updateItem, removeItem } = useCart();
+  const product = getCatalogItem(line.id);
+  const [giftOpen, setGiftOpen] = useState(false);
+  const [recipient, setRecipient] = useState(
+    line.giftcardTo ?? line.giftUsername ?? "",
+  );
+  const [giftError, setGiftError] = useState("");
+  const name = product?.name ?? `Package ${line.id}`;
+  const isGiftCard = product?.id.startsWith("gift-card") ?? false;
+  const canGift =
+    !!product &&
+    product.id !== "subscription" &&
+    (isGiftCard || (product.price > 0 && !line.giftcardTo));
+
+  const saveGift = (event: FormEvent) => {
+    event.preventDefault();
+    event.stopPropagation();
+    const value = recipient.trim();
+    if (isGiftCard && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      setGiftError("Enter a valid recipient email address.");
+      return;
+    }
+    if (!value) {
+      setGiftError(
+        isGiftCard
+          ? "Enter a recipient email address."
+          : "Enter a recipient username.",
+      );
+      return;
+    }
+    updateItem(
+      line.id,
+      isGiftCard
+        ? { giftcardTo: value, giftUsername: undefined }
+        : { giftUsername: value, giftcardTo: undefined },
+    );
+    setGiftOpen(false);
+    setGiftError("");
+  };
 
   return (
-    <main className="sg-cart-page">
-      <div className="sg-cart-page__container">
-        <div className="sg-cart-page__heading">
-          <div>
-            <span className="sg-eyebrow">YOUR ORDER</span>
-            <h1>Shopping cart</h1>
+    <div
+      className="wRexPG_card m_e615b15f mantine-Card-root m_1b7284a3 mantine-Paper-root"
+      data-with-border="true"
+      style={{ padding: 16 }}
+    >
+      <div
+        className={`wRexPG_layout${product?.image ? " wRexPG_withImage" : ""}`}
+      >
+        {product?.image && (
+          <Link
+            href={product.href}
+            className="wRexPG_thumbnail"
+            aria-label={name}
+          >
+            <Image
+              src={product.image}
+              alt={name}
+              width={160}
+              height={90}
+              sizes="(min-width: 640px) 144px, 68px"
+              className="wRexPG_image"
+              unoptimized
+            />
+          </Link>
+        )}
+        <div className="wRexPG_details">
+          <Link href={product?.href ?? "/scripts"} className="wRexPG_title">
+            {name}
+          </Link>
+          <div className="wRexPG_meta">
+            {isGiftCard || line.giftcardTo ? (
+              <div className="flex items-center gap-1 font-medium text-[#888]">
+                <GiftIcon />
+                {line.giftcardTo ? (
+                  <span className="break-all">{line.giftcardTo}</span>
+                ) : (
+                  <button
+                    type="button"
+                    className="text-orange-400"
+                    onClick={() => setGiftOpen(true)}
+                  >
+                    Enter recipient email
+                  </button>
+                )}
+              </div>
+            ) : line.giftUsername ? (
+              <div className="flex items-center gap-1 font-medium text-orange-400 min-w-0">
+                <GiftIcon />
+                <span className="break-all">Gift for {line.giftUsername}</span>
+              </div>
+            ) : null}
           </div>
-          {items.length > 0 && (
+        </div>
+        <div className="wRexPG_rail">
+          <div className="wRexPG_price">
+            {product ? priceLabel(product) : "Price confirmed at checkout"}
+            {product?.interval && <small>/month</small>}
+          </div>
+        </div>
+        <div className="wRexPG_actions">
+          {canGift && (
             <button
               type="button"
-              className="sg-text-button"
-              onClick={clearCart}
+              className="wRexPG_giftButton"
+              aria-label={
+                line.giftUsername
+                  ? `Edit gift for ${name}`
+                  : `Send ${name} as a gift`
+              }
+              onClick={() => setGiftOpen(true)}
             >
-              Clear cart
+              <GiftIcon size={13} />{" "}
+              {line.giftUsername ? "Edit gift" : "Send as gift"}
             </button>
           )}
+          <button
+            type="button"
+            className="wRexPG_removeButton mantine-ActionIcon-root"
+            aria-label={`Remove ${name}`}
+            title={`Remove ${name}`}
+            onClick={() => removeItem(line.id)}
+          >
+            <CloseIcon />
+          </button>
         </div>
-        {!isReady ? (
-          <p className="sg-cart-page__empty" role="status">
-            Loading your cart…
-          </p>
-        ) : items.length === 0 ? (
-          <div className="sg-cart-page__empty">
-            <div className="sg-cart-page__emptyIcon" aria-hidden="true">
-              ◌
-            </div>
-            <h2>Your cart is empty</h2>
+      </div>
+      {giftOpen && (
+        <div
+          className="sg-dialog-backdrop"
+          role="presentation"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) setGiftOpen(false);
+          }}
+        >
+          <div
+            className="sg-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={`gift-title-${line.id}`}
+          >
+            <button
+              type="button"
+              className="sg-dialog__close"
+              aria-label="Close gift dialog"
+              onClick={() => setGiftOpen(false)}
+            >
+              <CloseIcon size={20} />
+            </button>
+            <h2 id={`gift-title-${line.id}`}>
+              {line.giftUsername || line.giftcardTo
+                ? "Edit gift"
+                : `Send ${name} as a gift`}
+            </h2>
             <p>
-              Explore the scripts and find the right upgrade for your server.
+              {isGiftCard
+                ? "Enter the email address where the gift card should be delivered."
+                : "Enter the username of the player you want to send this script to."}
             </p>
-            <Link className="sg-primary-link" href="/scripts">
-              Browse scripts
-            </Link>
-          </div>
-        ) : (
-          <div className="sg-cart-page__layout">
-            <section className="sg-cart-page__items" aria-label="Cart items">
-              {items.map((line) => {
-                const product = getCatalogItem(line.id);
-                if (!product) return null;
-                return (
-                  <article className="sg-cart-line" key={line.id}>
-                    <Link
-                      href={product.href}
-                      className="sg-cart-line__image"
-                      aria-label={product.name}
-                    >
-                      <Image
-                        src={product.image}
-                        alt=""
-                        width={112}
-                        height={63}
-                        unoptimized
-                      />
-                    </Link>
-                    <div className="sg-cart-line__copy">
-                      <Link href={product.href}>{product.name}</Link>
-                      <p>{product.description}</p>
-                      <span>
-                        {formatPrice(product.price)}
-                        {product.interval ? ` / ${product.interval}` : ""}
-                      </span>
-                    </div>
-                    <div
-                      className="sg-cart-line__quantity"
-                      aria-label={`Quantity for ${product.name}`}
-                    >
-                      <button
-                        type="button"
-                        aria-label={`Decrease ${product.name} quantity`}
-                        onClick={() =>
-                          updateQuantity(line.id, line.quantity - 1)
-                        }
-                      >
-                        −
-                      </button>
-                      <span aria-live="polite">{line.quantity}</span>
-                      <button
-                        type="button"
-                        aria-label={`Increase ${product.name} quantity`}
-                        onClick={() =>
-                          updateQuantity(line.id, line.quantity + 1)
-                        }
-                      >
-                        +
-                      </button>
-                    </div>
-                    <strong className="sg-cart-line__total">
-                      {formatPrice(product.price * line.quantity)}
-                    </strong>
-                    <button
-                      type="button"
-                      className="sg-cart-line__remove"
-                      aria-label={`Remove ${product.name}`}
-                      onClick={() => removeItem(line.id)}
-                    >
-                      Remove
-                    </button>
-                  </article>
-                );
-              })}
-            </section>
-            <aside className="sg-cart-page__summary" aria-label="Order summary">
-              <h2>Order summary</h2>
-              <div>
-                <span>Items</span>
-                <span>
-                  {items.reduce((sum, line) => sum + line.quantity, 0)}
-                </span>
-              </div>
-              <div className="sg-cart-page__total">
-                <span>Total</span>
-                <strong>{formatPrice(total)}</strong>
-              </div>
-              <p>Taxes and final pricing are confirmed at checkout.</p>
-              <button
-                type="button"
-                className="sg-primary-button"
-                onClick={() =>
-                  setMessage(
-                    "Checkout is ready to connect to the secure store.",
-                  )
+            <form data-local-form onSubmit={saveGift}>
+              <input
+                className="qAWlQq_input mantine-Input-input w-full"
+                type={isGiftCard ? "email" : "text"}
+                value={recipient}
+                onChange={(event) => setRecipient(event.target.value)}
+                placeholder={
+                  isGiftCard ? "recipient@example.com" : "FiveM username"
                 }
-              >
-                Continue to checkout
-              </button>
-              {message && (
-                <p role="status" className="sg-cart-page__message">
-                  {message}
+                aria-label={
+                  isGiftCard ? "Recipient email" : "Recipient username"
+                }
+                required
+              />
+              {giftError && (
+                <p role="alert" className="text-red-400 text-sm mt-2">
+                  {giftError}
                 </p>
               )}
-              <Link href="/scripts">Continue shopping</Link>
-            </aside>
+              <div className="flex justify-end gap-2 mt-5">
+                <button
+                  type="button"
+                  className="sg-text-button"
+                  onClick={() => setGiftOpen(false)}
+                >
+                  Cancel
+                </button>
+                <button type="submit" className="sg-primary-button">
+                  Save gift
+                </button>
+              </div>
+            </form>
           </div>
-        )}
-      </div>
-    </main>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function codeName(type: CartCode["type"]) {
+  return type === "giftcards"
+    ? "Gift card"
+    : type === "creator-codes"
+      ? "Creator code"
+      : "Coupon";
+}
+
+export default function CartPage() {
+  const { items, codes, total, isReady, addCode, removeCode } = useCart();
+  const [codeOpen, setCodeOpen] = useState(false);
+  const [codeType, setCodeType] = useState<CartCode["type"]>("coupons");
+  const [codeValue, setCodeValue] = useState("");
+  const [codeError, setCodeError] = useState("");
+  const [checkoutOpen, setCheckoutOpen] = useState(false);
+
+  const applyCode = (event: FormEvent) => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (!codeValue.trim()) {
+      setCodeError("Enter a code to apply.");
+      return;
+    }
+    addCode(codeType, codeValue);
+    setCodeValue("");
+    setCodeError("");
+    setCodeOpen(false);
+  };
+
+  return (
+    <div
+      className="n-3ZgW_page m_7485cace mantine-Container-root"
+      data-strategy="block"
+      style={
+        { maxWidth: "calc(93.75rem * var(--mantine-scale))" } as CSSProperties
+      }
+    >
+      <section className="n-3ZgW_cart" aria-label="Your cart">
+        <div>
+          <div className="flex flex-col items-center gap-3 text-center mb-8">
+            <h1 className="text-[40px] font-bold !text-white mt-0 leading-none">
+              Cart
+            </h1>
+            <p className="text-[#666] font-medium text-sm">
+              {items.length} package{items.length === 1 ? "" : "s"}
+            </p>
+          </div>
+          <div className="flex flex-col gap-3">
+            {!isReady ? (
+              <p className="text-[#888]">Loading your cart…</p>
+            ) : items.length ? (
+              items.map((line) => <CartItemCard key={line.id} line={line} />)
+            ) : (
+              <div>
+                <p className="text-[#888]">
+                  Your basket is empty. Your players are missing out on the
+                  ultimate FiveM experience.
+                </p>
+                <Link
+                  href="/scripts"
+                  className="mantine-focus-auto qAWlQq_button !font-bold mt-5 m_77c9d27d mantine-Button-root m_87cf2631 mantine-UnstyledButton-root"
+                  data-variant="light"
+                  data-size="md"
+                >
+                  <span>Browse Scripts</span> <ArrowIcon />
+                </Link>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+      <section className="n-3ZgW_summary" aria-label="Cart summary">
+        <div className="lg:sticky top-8">
+          <div
+            className="m_e615b15f mantine-Card-root m_1b7284a3 mantine-Paper-root"
+            data-with-border="true"
+            style={
+              { "--paper-shadow": "var(--mantine-shadow-lg)" } as CSSProperties
+            }
+          >
+            <h3 className="text-lg font-extrabold mb-5 mt-0 text-white">
+              Cart Summary
+            </h3>
+            <div className="mb-4 text-[16px]">
+              {items.length ? (
+                <>
+                  <div className="flex justify-between gap-3 mb-1">
+                    <div>Sub total</div>
+                    <div>{formatPrice(total)}</div>
+                  </div>
+                  <div className="flex justify-between gap-3 mb-1 font-bold text-white text-lg">
+                    <div>Estimated Total</div>
+                    <div>{formatPrice(total)}</div>
+                  </div>
+                </>
+              ) : (
+                <p className="text-sm text-[#888]">
+                  Prices will be confirmed at checkout.
+                </p>
+              )}
+              {codes.length > 0 && (
+                <div
+                  aria-label="Cart codes"
+                  className="mt-3 flex flex-wrap gap-2 text-xs"
+                >
+                  {codes.map((code) => (
+                    <div
+                      key={code.type}
+                      aria-label={codeName(code.type)}
+                      className={`inline-flex max-w-full items-center gap-1.5 rounded-full border py-0.5 pl-2.5 pr-0.5 ${
+                        code.type === "giftcards"
+                          ? "border-orange-400/25 bg-orange-400/10 text-orange-200"
+                          : "border-green-400/25 bg-green-400/10 text-green-200"
+                      }`}
+                    >
+                      {code.type === "giftcards" ? (
+                        <GiftIcon size={14} />
+                      ) : (
+                        <TagIcon size={14} />
+                      )}
+                      <span className="min-w-0 leading-4 [overflow-wrap:anywhere]">
+                        {code.type === "giftcards"
+                          ? `•••• ${code.code.slice(-4)}`
+                          : code.code}
+                      </span>
+                      <button
+                        type="button"
+                        className="rCs21W_removeCode"
+                        aria-label={`Remove ${codeName(code.type).toLowerCase()}`}
+                        onClick={() => removeCode(code.type)}
+                      >
+                        <CloseIcon />
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              )}
+              <button
+                type="button"
+                className="mt-3 inline-flex items-center gap-2 text-sm text-white text-left"
+                onClick={() => setCodeOpen(true)}
+              >
+                <TagIcon />
+                <span className="underline decoration-[var(--mantine-color-myColor-4)] underline-offset-2">
+                  Have a coupon or gift card?
+                </span>
+              </button>
+            </div>
+            <button
+              type="button"
+              className="mantine-focus-auto qAWlQq_button rCs21W_checkoutButton !px-4 m_77c9d27d mantine-Button-root m_87cf2631 mantine-UnstyledButton-root"
+              data-variant="filled"
+              data-size="md"
+              data-intentional-disabled="true"
+              disabled={!isReady || items.length === 0}
+              onClick={() => setCheckoutOpen(true)}
+            >
+              <Image
+                src="/assets/media/fivem-logo.png"
+                alt=""
+                width={18}
+                height={20}
+                className="rCs21W_loginIcon mr-2 shrink-0"
+                unoptimized
+              />
+              <span>Login to checkout</span>
+            </button>
+            <p className="mt-3 text-xs leading-5 text-[#888] text-center">
+              You'll be redirected to Cfx.re to log in with your FiveM account.
+            </p>
+            <Image
+              src="/assets/media/payment-methods.webp"
+              alt="Apple Pay, Google Pay, Mastercard, Visa and American Express"
+              width={300}
+              height={30}
+              sizes="(max-width: 359px) 234px, 300px"
+              className="rCs21W_paymentMethods"
+              unoptimized
+            />
+            <div className="flex justify-center gap-2 items-center font-medium text-sm text-[#666]">
+              <span>Powered by</span>
+              <Image
+                src="/assets/media/tebex-logo.png"
+                alt="Tebex"
+                width={60}
+                height={32}
+                className="mt-[-4px] opacity-40"
+                unoptimized
+              />
+            </div>
+            <p className="mt-3 font-medium text-xs text-[#666] text-center">
+              Our checkout process is owned &amp; operated by Tebex Limited, who
+              handle product fulfilment, billing support and refunds.
+            </p>
+          </div>
+        </div>
+      </section>
+      {codeOpen && (
+        <div className="sg-dialog-backdrop" role="presentation">
+          <div
+            className="sg-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="cart-code-title"
+          >
+            <button
+              type="button"
+              className="sg-dialog__close"
+              aria-label="Close code dialog"
+              onClick={() => setCodeOpen(false)}
+            >
+              <CloseIcon size={20} />
+            </button>
+            <h2 id="cart-code-title">Apply a code</h2>
+            <p>Add a coupon, creator code, or gift card to your cart.</p>
+            <form data-local-form onSubmit={applyCode}>
+              <select
+                className="qAWlQq_input mantine-Input-input w-full mb-3"
+                aria-label="Code type"
+                value={codeType}
+                onChange={(event) =>
+                  setCodeType(event.target.value as CartCode["type"])
+                }
+              >
+                <option value="coupons">Coupon</option>
+                <option value="giftcards">Gift card</option>
+                <option value="creator-codes">Creator code</option>
+              </select>
+              <input
+                className="qAWlQq_input mantine-Input-input w-full"
+                value={codeValue}
+                onChange={(event) => setCodeValue(event.target.value)}
+                placeholder={
+                  codeType === "giftcards"
+                    ? "XXXX XXXX XXXX XXXX"
+                    : "Enter your code"
+                }
+                aria-label="Code"
+                required
+              />
+              {codeError && (
+                <p role="alert" className="text-red-400 text-sm mt-2">
+                  {codeError}
+                </p>
+              )}
+              <div className="flex justify-end gap-2 mt-5">
+                <button
+                  type="button"
+                  className="sg-text-button"
+                  onClick={() => setCodeOpen(false)}
+                >
+                  Cancel
+                </button>
+                <button type="submit" className="sg-primary-button">
+                  Apply code
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+      {checkoutOpen && (
+        <div className="sg-dialog-backdrop" role="presentation">
+          <div
+            className="sg-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="checkout-login-title"
+          >
+            <button
+              type="button"
+              className="sg-dialog__close"
+              aria-label="Close checkout dialog"
+              onClick={() => setCheckoutOpen(false)}
+            >
+              <CloseIcon size={20} />
+            </button>
+            <h2 id="checkout-login-title">Login to checkout</h2>
+            <p>
+              You'll be redirected to Cfx.re to log in with your FiveM account.
+            </p>
+            <a
+              className="sg-primary-link"
+              href="https://portal.cfx.re"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Continue to Cfx.re
+            </a>
+          </div>
+        </div>
+      )}
+    </div>
   );
 }

@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
+import { useCartPreview } from "@/components/cart-preview";
 import { useCart } from "@/components/cart-provider";
 import {
   catalog,
@@ -94,7 +95,7 @@ function setSliderValue(slider: HTMLElement, value: number) {
 
 export default function SiteInteractions() {
   const pathname = usePathname();
-  const router = useRouter();
+  const { openCart } = useCartPreview();
   const { addItem } = useCart();
   const [dialog, setDialog] = useState<DialogState | null>(null);
   const [notice, setNotice] = useState<NoticeState | null>(null);
@@ -133,6 +134,7 @@ export default function SiteInteractions() {
       document
         .querySelectorAll<HTMLButtonElement>("button[disabled]")
         .forEach((button) => {
+          if (button.dataset.intentionalDisabled === "true") return;
           button.disabled = false;
           button.removeAttribute("data-disabled");
         });
@@ -264,20 +266,21 @@ export default function SiteInteractions() {
       }
 
       const button = target.closest<HTMLButtonElement>("button");
-      if (!button || button.dataset.storeHeaderControl === "true") return;
-      const label = button.getAttribute("aria-label") ?? "";
-      const text = button.textContent?.replace(/\s+/g, " ").trim() ?? "";
-
+      if (!button) return;
       if (button.dataset.cartTrigger === "true") {
         event.preventDefault();
-        router.push("/cart");
+        openCart(button);
         return;
       }
+      if (button.dataset.storeHeaderControl === "true") return;
+      const label = button.getAttribute("aria-label") ?? "";
+      const text = button.textContent?.replace(/\s+/g, " ").trim() ?? "";
 
       if (/subscribe to jg\+/i.test(text)) {
         event.preventDefault();
         addItem("subscription");
         notify("JG+ Subscription added to your cart.", true);
+        openCart(button);
         return;
       }
 
@@ -319,6 +322,7 @@ export default function SiteInteractions() {
         event.preventDefault();
         addItem(product.id);
         notify(`${product.name} added to your cart.`, true);
+        openCart(button);
         return;
       }
 
@@ -419,6 +423,7 @@ export default function SiteInteractions() {
     const onSubmit = (event: SubmitEvent) => {
       const form = event.target;
       if (!(form instanceof HTMLFormElement)) return;
+      if (form.hasAttribute("data-local-form")) return;
       event.preventDefault();
       const email = form.querySelector<HTMLInputElement>('input[type="email"]');
       if (email) {
@@ -531,7 +536,7 @@ export default function SiteInteractions() {
       window.removeEventListener("scroll", updateStickyBars);
       window.removeEventListener("resize", updateStickyBars);
     };
-  }, [addItem, openDialog, pathname, router]);
+  }, [addItem, openCart, openDialog, pathname]);
 
   return (
     <>
