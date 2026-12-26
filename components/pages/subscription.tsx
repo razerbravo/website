@@ -247,9 +247,7 @@ export default function SubscriptionPage() {
                         }
                         data-variant={"white"}
                         data-size={"xl"}
-                        data-loading={"true"}
                         type={"button"}
-                        disabled
                       >
                         <span
                           style={
@@ -283,7 +281,6 @@ export default function SubscriptionPage() {
                         <span className={"m_80f1301b mantine-Button-inner"}>
                           <span
                             className={"m_811560b9 mantine-Button-label"}
-                            data-loading={"true"}
                           >
                             <div className={"flex items-center gap-4"}>
                               <svg
@@ -4827,9 +4824,7 @@ export default function SubscriptionPage() {
                   }
                   data-variant={"white"}
                   data-size={"xl"}
-                  data-loading={"true"}
                   type={"button"}
-                  disabled
                 >
                   <span
                     style={
@@ -4860,7 +4855,6 @@ export default function SubscriptionPage() {
                   <span className={"m_80f1301b mantine-Button-inner"}>
                     <span
                       className={"m_811560b9 mantine-Button-label"}
-                      data-loading={"true"}
                     >
                       <div className={"flex items-center gap-4"}>
                         <svg

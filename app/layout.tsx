@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { CartProvider } from "@/components/cart-provider";
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
+import SiteInteractions from "@/components/site-interactions";
 import { jetBrainsMono, plusJakartaSans } from "@/lib/fonts";
 import "./globals.css";
 
@@ -37,11 +39,14 @@ export default function RootLayout({
       data-mantine-color-scheme="dark"
     >
       <body>
-        <div className="flex flex-col min-h-screen">
-          <SiteHeader />
-          <div className="flex-[1_0_auto]">{children}</div>
-          <SiteFooter />
-        </div>
+        <CartProvider>
+          <div className="flex flex-col min-h-screen">
+            <SiteHeader />
+            <div className="flex-[1_0_auto]">{children}</div>
+            <SiteFooter />
+          </div>
+          <SiteInteractions />
+        </CartProvider>
       </body>
     </html>
   );

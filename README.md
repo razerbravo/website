@@ -20,6 +20,9 @@ npm run build
 
 - `app/layout.tsx` defines the shared HTML shell, header, footer, and global styles.
 - `app/page.tsx` and `app/[...slug]/page.tsx` render the canonical routes from `lib/pages.ts`.
+- `app/cart/page.tsx` renders the persistent shopping cart at `/cart`.
+- `components/cart-provider.tsx` manages cart state, while `components/site-interactions.tsx` wires the captured page controls to React behavior.
+- `components/ui/` contains live gift-card, resource-monitor, and mileage UI components.
 - `lib/fonts.ts` loads Plus Jakarta Sans and JetBrains Mono with `next/font/google`.
 - `lib/pages.ts` and `lib/metadata.ts` define typed routes and per-page social metadata.
 - `components/pages/` contains the typed page components.

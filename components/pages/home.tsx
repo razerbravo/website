@@ -266,7 +266,7 @@ export default function HomePage() {
                       data-size={"md"}
                       tabIndex={-1}
                       aria-label={"Stance"}
-                      aria-disabled={"true"}
+                      aria-disabled={"false"}
                     >
                       <div
                         className={"m_a8645c2 mantine-Slider-trackContainer"}
@@ -2260,9 +2260,7 @@ export default function HomePage() {
                       }
                       data-variant={"white"}
                       data-size={"md"}
-                      data-disabled={"true"}
                       type={"submit"}
-                      disabled
                     >
                       <span className={"m_80f1301b mantine-Button-inner"}>
                         <span className={"m_811560b9 mantine-Button-label"}>

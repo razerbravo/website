@@ -1,22 +1,44 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
-import type { CSSProperties } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useState, type CSSProperties } from "react";
+import { useCart } from "@/components/cart-provider";
 
 export default function SiteHeader() {
+  const pathname = usePathname();
+  const { count } = useCart();
+  const [navigationOpen, setNavigationOpen] = useState(false);
+  const [additionalOpen, setAdditionalOpen] = useState(false);
+  const [loginOpen, setLoginOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    setNavigationOpen(false);
+    setAdditionalOpen(false);
+  }, [pathname]);
+
   return (
     <header
-      className={"relative h-[90px] w-full z-50"}
+      className={"sticky top-0 h-[90px] w-full z-50"}
       data-store-header={"true"}
-      data-navigation-open={"false"}
-      data-scrolled={"false"}
+      data-navigation-open={String(navigationOpen)}
+      data-scrolled={String(scrolled)}
     >
       <div className={"yUQ6Nq_bar"} data-store-header-bar={"true"}>
         <div
           data-store-navigation-overlay={"true"}
-          aria-hidden={"true"}
-          className={
-            "fixed inset-0 h-[100dvh] w-full xl:hidden transition-opacity duration-300 pointer-events-none opacity-0 bg-black/55 backdrop-blur-2xl before:absolute before:inset-0 before:bg-[radial-gradient(circle_at_top_left,rgba(255,103,0,0.34),transparent_42%),linear-gradient(180deg,rgba(255,255,255,0.14),rgba(255,255,255,0.04))] before:border before:border-white/10 before:shadow-2xl before:shadow-black/40"
-          }
+          aria-hidden={!navigationOpen}
+          onClick={() => setNavigationOpen(false)}
+          className={`fixed inset-0 h-[100dvh] w-full xl:hidden transition-opacity duration-300 ${navigationOpen ? "opacity-100" : "pointer-events-none opacity-0"} bg-black/55 backdrop-blur-2xl before:absolute before:inset-0 before:bg-[radial-gradient(circle_at_top_left,rgba(255,103,0,0.34),transparent_42%),linear-gradient(180deg,rgba(255,255,255,0.14),rgba(255,255,255,0.04))] before:border before:border-white/10 before:shadow-2xl before:shadow-black/40`}
         />
         <div
           style={
@@ -43,8 +65,12 @@ export default function SiteHeader() {
                 data-size={"md"}
                 type={"button"}
                 data-store-nav-toggle={"true"}
-                aria-label={"Open navigation"}
-                aria-expanded={"false"}
+                data-opened={String(navigationOpen)}
+                onClick={() => setNavigationOpen((value) => !value)}
+                aria-label={
+                  navigationOpen ? "Close navigation" : "Open navigation"
+                }
+                aria-expanded={navigationOpen}
                 aria-controls={"store-navigation"}
               >
                 <div
@@ -55,9 +81,8 @@ export default function SiteHeader() {
               <nav
                 id={"store-navigation"}
                 aria-label={"Main navigation"}
-                className={
-                  "pointer-events-none fixed inset-x-0 top-[90px] z-10 max-h-[calc(100dvh-90px)] overflow-y-auto px-8 xl:static xl:flex xl:max-h-none xl:overflow-visible xl:px-0 hidden"
-                }
+                data-navigation-open={String(navigationOpen)}
+                className={`pointer-events-none fixed inset-x-0 top-[90px] z-10 max-h-[calc(100dvh-90px)] overflow-y-auto px-8 xl:static xl:flex xl:max-h-none xl:overflow-visible xl:px-0 ${navigationOpen ? "block" : "hidden"}`}
               >
                 <div
                   className={
@@ -94,7 +119,9 @@ export default function SiteHeader() {
                       aria-label={"Additional links"}
                       className={"NbzOyG_trigger yUQ6Nq_link"}
                       aria-haspopup={"menu"}
-                      aria-expanded={"false"}
+                      aria-expanded={additionalOpen}
+                      data-expanded={additionalOpen ? "true" : undefined}
+                      onClick={() => setAdditionalOpen((value) => !value)}
                       id={"mantine-_R_qdkvtb_-target"}
                     >
                       <svg
@@ -132,6 +159,51 @@ export default function SiteHeader() {
                         <path d={"M6 9l6 6l6 -6"} />
                       </svg>
                     </button>
+                    {additionalOpen && (
+                      <div
+                        className="sg-header-dropdown"
+                        role="menu"
+                        aria-label="Additional links"
+                      >
+                        <Link
+                          role="menuitem"
+                          href="/gift-cards"
+                          onClick={() => setAdditionalOpen(false)}
+                        >
+                          Gift Cards
+                        </Link>
+                        <Link
+                          role="menuitem"
+                          href="/about"
+                          onClick={() => setAdditionalOpen(false)}
+                        >
+                          About
+                        </Link>
+                        <Link
+                          role="menuitem"
+                          href="/brand"
+                          onClick={() => setAdditionalOpen(false)}
+                        >
+                          Brand Guide
+                        </Link>
+                        <a
+                          role="menuitem"
+                          href="https://docs.jgscripts.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Docs
+                        </a>
+                        <a
+                          role="menuitem"
+                          href="https://blog.jgscripts.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Blog
+                        </a>
+                      </div>
+                    )}
                   </div>
                   <div className={"NbzOyG_mobileLinks"}>
                     <Link
@@ -404,6 +476,8 @@ export default function SiteHeader() {
                   type={"button"}
                   data-store-header-control={"true"}
                   aria-label={"Login with FiveM"}
+                  aria-haspopup={"dialog"}
+                  onClick={() => setLoginOpen(true)}
                 >
                   <span className={"m_80f1301b mantine-Button-inner"}>
                     <span className={"m_811560b9 mantine-Button-label"}>
@@ -434,12 +508,9 @@ export default function SiteHeader() {
                 </button>
               </div>
               <span className={"lejRnq_anchor"}>
-                <button
-                  type={"button"}
-                  aria-label={"Shopping cart"}
-                  aria-haspopup={"dialog"}
-                  aria-expanded={"false"}
-                  data-cart-trigger={"true"}
+                <Link
+                  href="/cart"
+                  aria-label={`Shopping cart with ${count} ${count === 1 ? "item" : "items"}`}
                   data-cart-placement={"header"}
                   data-store-header-control={"true"}
                   className={"lejRnq_trigger"}
@@ -462,12 +533,65 @@ export default function SiteHeader() {
                     <path d={"M17 17h-11v-14h-2"} />
                     <path d={"M6 5l14 1l-1 7h-13"} />
                   </svg>
-                </button>
+                  {count > 0 && (
+                    <span
+                      className="lejRnq_count"
+                      data-store-cart-count={"true"}
+                    >
+                      {count}
+                    </span>
+                  )}
+                </Link>
               </span>
             </div>
           </div>
         </div>
       </div>
+      {loginOpen && (
+        <div
+          className="sg-dialog-backdrop"
+          role="presentation"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) setLoginOpen(false);
+          }}
+        >
+          <div
+            className="sg-dialog sg-login-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="sg-login-title"
+          >
+            <button
+              type="button"
+              className="sg-dialog__close"
+              aria-label="Close login dialog"
+              onClick={() => setLoginOpen(false)}
+            >
+              ×
+            </button>
+            <Image
+              src="/assets/media/fivem-logo.png"
+              alt=""
+              width={32}
+              height={36}
+              unoptimized
+            />
+            <h2 id="sg-login-title">Login with FiveM</h2>
+            <p>
+              Sign in through the JG Scripts store to access your purchases and
+              downloads.
+            </p>
+            <a
+              className="sg-primary-link"
+              href="https://jgscripts.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Continue to JG Scripts
+            </a>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

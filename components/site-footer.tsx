@@ -1,8 +1,13 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
-import type { CSSProperties } from "react";
+import { useState, type CSSProperties } from "react";
 
 export default function SiteFooter() {
+  const [currencyOpen, setCurrencyOpen] = useState(false);
+  const [currency, setCurrency] = useState<"GBP" | "USD" | "EUR">("GBP");
+
   return (
     <footer className={"py-[30px] footer mt-[40px] flex-shrink-0"}>
       <div
@@ -76,14 +81,21 @@ export default function SiteFooter() {
                 data-size={"sm"}
                 type={"button"}
                 aria-haspopup={"menu"}
-                aria-expanded={"false"}
+                aria-expanded={currencyOpen}
+                onClick={() => setCurrencyOpen((value) => !value)}
                 id={"mantine-_R_52rvtb_-target"}
               >
                 <span className={"m_80f1301b mantine-Button-inner"}>
                   <span className={"m_811560b9 mantine-Button-label"}>
                     <div className={"flex items-center gap-1.5"}>
-                      <span className={"text-base leading-none"}>{"🇬🇧"}</span>
-                      <div>{"GBP"}</div>
+                      <span className={"text-base leading-none"}>
+                        {currency === "GBP"
+                          ? "🇬🇧"
+                          : currency === "USD"
+                            ? "🇺🇸"
+                            : "🇪🇺"}
+                      </span>
+                      <div>{currency}</div>
                       <svg
                         xmlns={"http://www.w3.org/2000/svg"}
                         width={"20"}
@@ -102,6 +114,29 @@ export default function SiteFooter() {
                   </span>
                 </span>
               </button>
+              {currencyOpen && (
+                <div
+                  className="sg-currency-menu"
+                  role="menu"
+                  aria-label="Currency"
+                >
+                  {(["GBP", "USD", "EUR"] as const).map((value) => (
+                    <button
+                      type="button"
+                      role="menuitem"
+                      key={value}
+                      aria-checked={currency === value}
+                      onClick={() => {
+                        setCurrency(value);
+                        setCurrencyOpen(false);
+                      }}
+                    >
+                      {value === "GBP" ? "🇬🇧" : value === "USD" ? "🇺🇸" : "🇪🇺"}{" "}
+                      {value}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
           <div className={"flex flex-col gap-5 md:flex-row"}>

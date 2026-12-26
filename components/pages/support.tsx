@@ -1204,6 +1204,7 @@ export default function SupportPage() {
                     data-variant={"white"}
                     data-size={"md"}
                     type={"button"}
+                    aria-label={"Copy support email"}
                   >
                     <span className={"m_80f1301b mantine-Button-inner"}>
                       <span className={"m_811560b9 mantine-Button-label"}>

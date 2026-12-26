@@ -1,3 +1,4 @@
+import MileageOdometer from "@/components/ui/mileage-odometer";
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -197,7 +198,7 @@ export default function ScriptsVehicleMileagePage() {
           <div
             className={"_7TyB5q_reveal _36y1ma_artworkWindow"}
             data-media-reveal={"true"}
-            data-media-ready={"waiting"}
+            data-media-ready={"ready"}
             data-product-hero-artwork-window={"true"}
           >
             <div
@@ -234,16 +235,7 @@ export default function ScriptsVehicleMileagePage() {
                       "R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
                     }
                   />
-                  <Image
-                    alt={""}
-                    loading={"eager"}
-                    width={1500}
-                    height={430}
-                    decoding={"async"}
-                    style={{ color: "transparent" } as CSSProperties}
-                    src={"/assets/media/odometer.png"}
-                    unoptimized
-                  />
+                  <MileageOdometer variant="hero" />
                 </picture>
               </div>
             </div>
@@ -276,7 +268,6 @@ export default function ScriptsVehicleMileagePage() {
         <div
           className={"_5qiFva_bar"}
           aria-hidden={"true"}
-          inert
           data-product-sticky-purchase={"true"}
         >
           <div
@@ -674,67 +665,9 @@ export default function ScriptsVehicleMileagePage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
-                <div
-                  className={"oG212q_artwork"}
-                  style={{ aspectRatio: "1500 / 763" } as CSSProperties}
-                  role={"img"}
-                  aria-label={
-                    "A vehicle with its persistent mileage shown on the native odometer"
-                  }
-                >
-                  <div
-                    className={"oG212q_layer oG212q_background"}
-                    style={
-                      {
-                        left: "0%",
-                        top: "0%",
-                        width: "100%",
-                        height: "87.94233289646134%",
-                      } as CSSProperties
-                    }
-                  >
-                    <div className={"oG212q_depth"}>
-                      <Image
-                        alt={""}
-                        loading={"lazy"}
-                        width={1500}
-                        height={671}
-                        decoding={"async"}
-                        style={{ color: "transparent" } as CSSProperties}
-                        sizes={"(max-width: 767px) 300px, 360px"}
-                        src={"/assets/media/persistent-distance-background.png"}
-                        unoptimized
-                      />
-                    </div>
-                  </div>
-                  <div
-                    className={"oG212q_layer oG212q_foreground"}
-                    style={
-                      {
-                        left: "35.199999999999996%",
-                        top: "73.39449541284404%",
-                        width: "46.800000000000004%",
-                        height: "26.605504587155966%",
-                      } as CSSProperties
-                    }
-                  >
-                    <div className={"oG212q_depth"}>
-                      <Image
-                        alt={""}
-                        loading={"lazy"}
-                        width={702}
-                        height={203}
-                        decoding={"async"}
-                        style={{ color: "transparent" } as CSSProperties}
-                        sizes={"(max-width: 767px) 141px, 169px"}
-                        src={"/assets/media/persistent-distance-foreground.png"}
-                        unoptimized
-                      />
-                    </div>
-                  </div>
-                </div>
+                <MileageOdometer variant="feature" />
               </div>
               <div className={"_36y1ma_featureCopy"}>
                 <h2 id={"feature-1"}>{"Real-Time Vehicle Mileage"}</h2>
@@ -754,72 +687,9 @@ export default function ScriptsVehicleMileagePage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
-                <div
-                  className={"oG212q_artwork"}
-                  style={
-                    {
-                      aspectRatio: "1500 / 851",
-                      "--artwork-motion-factor": "0.2",
-                    } as CSSProperties
-                  }
-                  role={"img"}
-                  aria-label={
-                    "Miles and kilometres with six available odometer positions"
-                  }
-                >
-                  <div
-                    className={"oG212q_layer oG212q_background"}
-                    style={
-                      {
-                        left: "0%",
-                        top: "0%",
-                        width: "100%",
-                        height: "100%",
-                      } as CSSProperties
-                    }
-                  >
-                    <div className={"oG212q_depth"}>
-                      <Image
-                        alt={""}
-                        loading={"lazy"}
-                        width={1500}
-                        height={851}
-                        decoding={"async"}
-                        style={{ color: "transparent" } as CSSProperties}
-                        sizes={"(max-width: 767px) 300px, 360px"}
-                        src={"/assets/media/units-positions-background.png"}
-                        unoptimized
-                      />
-                    </div>
-                  </div>
-                  <div
-                    className={"oG212q_layer oG212q_foreground"}
-                    style={
-                      {
-                        left: "7.933333333333334%",
-                        top: "42.53819036427732%",
-                        width: "81.66666666666667%",
-                        height: "19.153936545240892%",
-                      } as CSSProperties
-                    }
-                  >
-                    <div className={"oG212q_depth"}>
-                      <Image
-                        alt={""}
-                        loading={"lazy"}
-                        width={1225}
-                        height={163}
-                        decoding={"async"}
-                        style={{ color: "transparent" } as CSSProperties}
-                        sizes={"(max-width: 767px) 245px, 294px"}
-                        src={"/assets/media/units-positions-foreground.png"}
-                        unoptimized
-                      />
-                    </div>
-                  </div>
-                </div>
+                <MileageOdometer variant="positions" />
               </div>
               <div className={"_36y1ma_featureCopy"}>
                 <h2 id={"feature-2"}>{"Miles or Kilometres"}</h2>
@@ -839,7 +709,7 @@ export default function ScriptsVehicleMileagePage() {
               <div
                 className={"_7TyB5q_reveal _36y1ma_featureArtwork"}
                 data-media-reveal={"true"}
-                data-media-ready={"waiting"}
+                data-media-ready={"ready"}
               >
                 <div
                   className={"oG212q_artwork"}
@@ -1163,7 +1033,6 @@ export default function ScriptsVehicleMileagePage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Mechanic"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -1313,7 +1182,6 @@ export default function ScriptsVehicleMileagePage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Dealerships v2"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -1462,7 +1330,6 @@ export default function ScriptsVehicleMileagePage() {
                     <button
                       type={"button"}
                       className={"I5dZBG_cardButton"}
-                      disabled
                       aria-label={"Add to cart: Used Vehicles"}
                     >
                       <span className={"I5dZBG_buttonLabel"}>
@@ -1614,9 +1481,7 @@ export default function ScriptsVehicleMileagePage() {
                     }
                     data-variant={"white"}
                     data-size={"md"}
-                    data-disabled={"true"}
                     type={"submit"}
-                    disabled
                   >
                     <span className={"m_80f1301b mantine-Button-inner"}>
                       <span className={"m_811560b9 mantine-Button-label"}>
