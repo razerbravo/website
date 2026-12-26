@@ -10,6 +10,26 @@ import {
 } from "@/components/cart-provider";
 import { formatPrice, getCatalogItem, type CatalogItem } from "@/lib/catalog";
 
+const lightButtonStyle = {
+  "--button-height": "var(--button-height-md)",
+  "--button-padding-x": "var(--button-padding-x-md)",
+  "--button-fz": "var(--mantine-font-size-md)",
+  "--button-bg": "var(--mantine-color-orange-light)",
+  "--button-hover": "var(--mantine-color-orange-light-hover)",
+  "--button-color": "var(--mantine-color-orange-light-color)",
+  "--button-bd": "calc(0.0625rem * var(--mantine-scale)) solid transparent",
+} as CSSProperties;
+
+const filledButtonStyle = {
+  "--button-height": "var(--button-height-md)",
+  "--button-padding-x": "var(--button-padding-x-md)",
+  "--button-fz": "var(--mantine-font-size-md)",
+  "--button-bg": "var(--mantine-color-orange-filled)",
+  "--button-hover": "var(--mantine-color-orange-filled-hover)",
+  "--button-color": "var(--mantine-color-white)",
+  "--button-bd": "calc(0.0625rem * var(--mantine-scale)) solid transparent",
+} as CSSProperties;
+
 function CloseIcon({ size = 14 }: { size?: number }) {
   return (
     <svg
@@ -354,8 +374,16 @@ export default function CartPage() {
                   className="mantine-focus-auto qAWlQq_button !font-bold mt-5 m_77c9d27d mantine-Button-root m_87cf2631 mantine-UnstyledButton-root"
                   data-variant="light"
                   data-size="md"
+                  style={lightButtonStyle}
                 >
-                  <span>Browse Scripts</span> <ArrowIcon />
+                  <span className="m_80f1301b mantine-Button-inner">
+                    <span className="m_811560b9 mantine-Button-label">
+                      <span className="flex items-center gap-2">
+                        <span>Browse Scripts</span>
+                        <ArrowIcon />
+                      </span>
+                    </span>
+                  </span>
                 </Link>
               </div>
             )}
@@ -447,16 +475,23 @@ export default function CartPage() {
               data-intentional-disabled="true"
               disabled={!isReady || items.length === 0}
               onClick={() => setCheckoutOpen(true)}
+              style={filledButtonStyle}
             >
-              <Image
-                src="/assets/media/fivem-logo.png"
-                alt=""
-                width={18}
-                height={20}
-                className="rCs21W_loginIcon mr-2 shrink-0"
-                unoptimized
-              />
-              <span>Login to checkout</span>
+              <span className="m_80f1301b mantine-Button-inner">
+                <span className="m_811560b9 mantine-Button-label">
+                  <span className="flex items-center justify-center">
+                    <Image
+                      src="/assets/media/fivem-logo.png"
+                      alt=""
+                      width={18}
+                      height={20}
+                      className="rCs21W_loginIcon mr-2 shrink-0"
+                      unoptimized
+                    />
+                    <span>Login to checkout</span>
+                  </span>
+                </span>
+              </span>
             </button>
             <p className="mt-3 text-xs leading-5 text-[#888] text-center">
               You'll be redirected to Cfx.re to log in with your FiveM account.

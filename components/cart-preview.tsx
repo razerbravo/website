@@ -186,6 +186,7 @@ export function CartPreviewProvider({ children }: { children: ReactNode }) {
   const [mobile, setMobile] = useState(false);
   const [position, setPosition] = useState<CSSProperties>({});
   const triggerRef = useRef<HTMLElement | null>(null);
+  const sourceRef = useRef<HTMLElement | null>(null);
   const openRef = useRef(false);
 
   const closeCart = useCallback(() => {
@@ -195,13 +196,24 @@ export function CartPreviewProvider({ children }: { children: ReactNode }) {
 
   const openCart = useCallback(
     (element: HTMLElement) => {
-      if (triggerRef.current === element && openRef.current) {
+      const placement = element.dataset.cartPlacement;
+      const anchor =
+        placement === "header" || placement === "sticky"
+          ? element
+          : (document.querySelector<HTMLElement>(
+              '[data-cart-placement="header"][data-cart-trigger="true"]',
+            ) ?? element);
+      if (
+        (sourceRef.current === element || triggerRef.current === anchor) &&
+        openRef.current
+      ) {
         closeCart();
         return;
       }
-      triggerRef.current = element;
+      sourceRef.current = element;
+      triggerRef.current = anchor;
       openRef.current = true;
-      setTrigger(element);
+      setTrigger(anchor);
       setOpen(true);
     },
     [closeCart],
