@@ -3,11 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState, type CSSProperties, type FormEvent } from "react";
-import {
-  useCart,
-  type CartCode,
-  type CartLine,
-} from "@/components/cart-provider";
+import { useCart, type CartLine } from "@/components/cart-provider";
 import { formatPrice, getCatalogItem, type CatalogItem } from "@/lib/catalog";
 
 const lightButtonStyle = {
@@ -153,6 +149,30 @@ function CartItemCard({ line }: { line: CartLine }) {
     setGiftError("");
   };
 
+  const recipientField = (
+    <>
+      <input
+        id={`gift-recipient-${line.id}`}
+        className="qAWlQq_input mantine-Input-input w-full"
+        type={isGiftCard ? "email" : "text"}
+        value={recipient}
+        onChange={(event) => {
+          setRecipient(event.target.value);
+          setGiftError("");
+        }}
+        placeholder={isGiftCard ? "you@example.com" : "Cfx.re username"}
+        aria-label={isGiftCard ? "Recipient email" : "Cfx.re username"}
+        maxLength={isGiftCard ? 254 : 100}
+        required
+      />
+      {giftError && (
+        <p role="alert" className="qAWlQq_error mantine-InputWrapper-error">
+          {giftError}
+        </p>
+      )}
+    </>
+  );
+
   return (
     <div
       className="wRexPG_card m_e615b15f mantine-Card-root m_1b7284a3 mantine-Paper-root"
@@ -242,68 +262,115 @@ function CartItemCard({ line }: { line: CartLine }) {
       </div>
       {giftOpen && (
         <div
-          className="sg-dialog-backdrop"
+          className="sg-dialog-backdrop fYZovG_root qLNjnq_backdrop"
           role="presentation"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setGiftOpen(false);
           }}
         >
           <div
-            className="sg-dialog"
+            className={`fYZovG_content qLNjnq_modal${isGiftCard ? " qLNjnq_giftCardModal" : ""}`}
             role="dialog"
             aria-modal="true"
             aria-labelledby={`gift-title-${line.id}`}
           >
-            <button
-              type="button"
-              className="sg-dialog__close"
-              aria-label="Close gift dialog"
-              onClick={() => setGiftOpen(false)}
-            >
-              <CloseIcon size={20} />
-            </button>
-            <h2 id={`gift-title-${line.id}`}>
-              {line.giftUsername || line.giftcardTo
-                ? "Edit gift"
-                : `Send ${name} as a gift`}
-            </h2>
-            <p>
-              {isGiftCard
-                ? "Enter the email address where the gift card should be delivered."
-                : "Enter the username of the player you want to send this script to."}
-            </p>
-            <form data-local-form onSubmit={saveGift}>
-              <input
-                className="qAWlQq_input mantine-Input-input w-full"
-                type={isGiftCard ? "email" : "text"}
-                value={recipient}
-                onChange={(event) => setRecipient(event.target.value)}
-                placeholder={
-                  isGiftCard ? "recipient@example.com" : "FiveM username"
-                }
-                aria-label={
-                  isGiftCard ? "Recipient email" : "Recipient username"
-                }
-                required
-              />
-              {giftError && (
-                <p role="alert" className="text-red-400 text-sm mt-2">
-                  {giftError}
+            <div className="fYZovG_header bg-transparent !pb-5">
+              <h2
+                id={`gift-title-${line.id}`}
+                className={`fYZovG_title ${isGiftCard ? "text-xl font-bold" : "!text-lg !font-semibold"}`}
+              >
+                {isGiftCard ? "Recipient Email" : "Send as a Gift"}
+              </h2>
+              <button
+                type="button"
+                className="fYZovG_close"
+                aria-label="Close gift modal"
+                onClick={() => setGiftOpen(false)}
+              >
+                <CloseIcon size={20} />
+              </button>
+            </div>
+            <div className="fYZovG_body">
+              {!isGiftCard && product?.image && (
+                <div className="qLNjnq_preview qLNjnq_withArtwork">
+                  <div className="qLNjnq_artwork">
+                    <Image
+                      src={product.image}
+                      alt={name}
+                      width={288}
+                      height={162}
+                      sizes="(max-width: 480px) 96px, 144px"
+                      className="qLNjnq_productImage"
+                      unoptimized
+                    />
+                    <Image
+                      src="/assets/media/gift-overlay.webp"
+                      alt=""
+                      width={3300}
+                      height={1532}
+                      sizes="(max-width: 480px) 96px, 144px"
+                      className="qLNjnq_ribbon"
+                      unoptimized
+                    />
+                  </div>
+                  <div className="qLNjnq_productDetails">
+                    <p className="qLNjnq_productName">{name}</p>
+                    <p className="qLNjnq_description">
+                      Delivered directly to their Keymaster account after
+                      purchase.
+                    </p>
+                  </div>
+                </div>
+              )}
+              {isGiftCard && (
+                <label
+                  htmlFor={`gift-recipient-${line.id}`}
+                  className="block text-[#dedede] mb-4 text-[16px] leading-6"
+                >
+                  Where should we send the gift card code?
+                </label>
+              )}
+              <form
+                data-local-form
+                onSubmit={saveGift}
+                className={isGiftCard ? "flex flex-col gap-3" : "qLNjnq_form"}
+              >
+                {!isGiftCard ? (
+                  <div className="qAWlQq_inputWrapper mantine-InputWrapper-root">
+                    <label
+                      htmlFor={`gift-recipient-${line.id}`}
+                      className="qAWlQq_label mantine-InputWrapper-label"
+                    >
+                      Cfx.re username <span className="text-red-400">*</span>
+                    </label>
+                    {recipientField}
+                  </div>
+                ) : (
+                  recipientField
+                )}
+                <button
+                  type="submit"
+                  className={`mantine-focus-auto qAWlQq_button w-full ${isGiftCard ? "!font-bold" : "qLNjnq_submit"} m_77c9d27d mantine-Button-root m_87cf2631 mantine-UnstyledButton-root`}
+                  data-variant="filled"
+                  data-size="md"
+                >
+                  <span className="m_80f1301b mantine-Button-inner">
+                    <span className="m_811560b9 mantine-Button-label">
+                      <span className="flex items-center justify-center gap-2">
+                        <GiftIcon size={18} />
+                        <span>{isGiftCard ? "Add to Cart" : "Save gift"}</span>
+                      </span>
+                    </span>
+                  </span>
+                </button>
+              </form>
+              {!isGiftCard && (
+                <p className="qLNjnq_note">
+                  You can buy one copy of each script per transaction. To gift
+                  the same script to multiple people, place separate orders.
                 </p>
               )}
-              <div className="flex justify-end gap-2 mt-5">
-                <button
-                  type="button"
-                  className="sg-text-button"
-                  onClick={() => setGiftOpen(false)}
-                >
-                  Cancel
-                </button>
-                <button type="submit" className="sg-primary-button">
-                  Save gift
-                </button>
-              </div>
-            </form>
+            </div>
           </div>
         </div>
       )}
@@ -311,18 +378,9 @@ function CartItemCard({ line }: { line: CartLine }) {
   );
 }
 
-function codeName(type: CartCode["type"]) {
-  return type === "giftcards"
-    ? "Gift card"
-    : type === "creator-codes"
-      ? "Creator code"
-      : "Coupon";
-}
-
 export default function CartPage() {
   const { items, codes, total, isReady, addCode, removeCode } = useCart();
   const [codeOpen, setCodeOpen] = useState(false);
-  const [codeType, setCodeType] = useState<CartCode["type"]>("coupons");
   const [codeValue, setCodeValue] = useState("");
   const [codeError, setCodeError] = useState("");
   const [checkoutOpen, setCheckoutOpen] = useState(false);
@@ -334,7 +392,7 @@ export default function CartPage() {
       setCodeError("Enter a code to apply.");
       return;
     }
-    addCode(codeType, codeValue);
+    addCode(codeValue);
     setCodeValue("");
     setCodeError("");
     setCodeOpen(false);
@@ -427,28 +485,18 @@ export default function CartPage() {
                   {codes.map((code) => (
                     <div
                       key={code.type}
-                      aria-label={codeName(code.type)}
-                      className={`inline-flex max-w-full items-center gap-1.5 rounded-full border py-0.5 pl-2.5 pr-0.5 ${
-                        code.type === "giftcards"
-                          ? "border-orange-400/25 bg-orange-400/10 text-orange-200"
-                          : "border-green-400/25 bg-green-400/10 text-green-200"
-                      }`}
+                      aria-label="Gift card"
+                      className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-orange-400/25 bg-orange-400/10 py-0.5 pl-2.5 pr-0.5 text-orange-200"
                     >
-                      {code.type === "giftcards" ? (
-                        <GiftIcon size={14} />
-                      ) : (
-                        <TagIcon size={14} />
-                      )}
+                      <GiftIcon size={14} />
                       <span className="min-w-0 leading-4 [overflow-wrap:anywhere]">
-                        {code.type === "giftcards"
-                          ? `•••• ${code.code.slice(-4)}`
-                          : code.code}
+                        •••• {code.code.slice(-4)}
                       </span>
                       <button
                         type="button"
                         className="rCs21W_removeCode"
-                        aria-label={`Remove ${codeName(code.type).toLowerCase()}`}
-                        onClick={() => removeCode(code.type)}
+                        aria-label="Remove gift card"
+                        onClick={() => removeCode()}
                       >
                         <CloseIcon />
                       </button>
@@ -463,7 +511,7 @@ export default function CartPage() {
               >
                 <TagIcon />
                 <span className="underline decoration-[var(--mantine-color-myColor-4)] underline-offset-2">
-                  Have a coupon or gift card?
+                  Have a gift card?
                 </span>
               </button>
             </div>
@@ -539,31 +587,15 @@ export default function CartPage() {
             >
               <CloseIcon size={20} />
             </button>
-            <h2 id="cart-code-title">Apply a code</h2>
-            <p>Add a coupon, creator code, or gift card to your cart.</p>
+            <h2 id="cart-code-title">Apply a gift card</h2>
+            <p>Add a gift card to your cart.</p>
             <form data-local-form onSubmit={applyCode}>
-              <select
-                className="qAWlQq_input mantine-Input-input w-full mb-3"
-                aria-label="Code type"
-                value={codeType}
-                onChange={(event) =>
-                  setCodeType(event.target.value as CartCode["type"])
-                }
-              >
-                <option value="coupons">Coupon</option>
-                <option value="giftcards">Gift card</option>
-                <option value="creator-codes">Creator code</option>
-              </select>
               <input
                 className="qAWlQq_input mantine-Input-input w-full"
                 value={codeValue}
                 onChange={(event) => setCodeValue(event.target.value)}
-                placeholder={
-                  codeType === "giftcards"
-                    ? "XXXX XXXX XXXX XXXX"
-                    : "Enter your code"
-                }
-                aria-label="Code"
+                placeholder="XXXX XXXX XXXX XXXX"
+                aria-label="Gift card code"
                 required
               />
               {codeError && (
